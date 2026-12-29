@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>FrameSharp · Device Demo Videos | Artligent</title>
+    <meta name="description" content="On-device demo recordings of FrameSharp for iOS and macOS showing offline, non-UGC photo super-resolution.">
+    <link rel="icon" type="image/png" href="/assets/framesharp/icon.png">
+    <link rel="stylesheet" href="/css/framesharp.css">
+    <style>
+        .video-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 24px 0;
+        }
+        .video-card h2 {
+            margin: 0 0 6px;
+            font-size: 20px;
+            color: var(--text);
+        }
+        .video-card p {
+            margin: 0 0 14px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+        video {
+            width: 100%;
+            max-height: 620px;
+            border-radius: 12px;
+            background: #000;
+            display: block;
+        }
+        .direct-link {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="wrap" aria-label="FrameSharp">
+            <a href="/" class="brand"><span aria-hidden="true">A</span>Artligent</a>
+            <div class="links">
+                <a href="/framesharp.html">Overview</a>
+                <a href="/framesharp-support.html">Support</a>
+                <a href="/framesharp-privacy.html">Privacy</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="article" style="max-width: 860px;">
+        <a class="identity" href="/framesharp.html">
+            <img src="/assets/framesharp/icon.png" width="44" height="44" alt="">
+            FrameSharp
+        </a>
+        <h1>FrameSharp Demo Videos (iOS &amp; macOS)</h1>
+        <p class="lead">Public, login-free recordings demonstrating that FrameSharp is a 100% offline, on-device photo &amp; video super-resolution utility with no text prompts, templates, user accounts, or community/UGC features.</p>
+
+        <section class="video-card" id="ios">
+            <h2>iOS Demo (Physical iPhone 14 Pro Max · Airplane Mode ON)</h2>
+            <p>Shows Home (no templates/prompts), Settings (Offline HD Model Ready 3.0 GB, no login/community), local photo import, 18× sped-up Metal tile processing, before/after zoom comparison, local Save to Photos, and the standard OS Share Sheet only.</p>
+            <video controls playsinline preload="metadata">
+                <source src="/assets/framesharp/framesharp-ios-demo.mp4" type="video/mp4">
+                <track kind="captions" src="/assets/framesharp/framesharp-ios-demo.vtt" srclang="en" label="English" default>
+            </video>
+            <a class="direct-link" href="/assets/framesharp/framesharp-ios-demo.mp4">Direct MP4 link (framesharp-ios-demo.mp4 · 3.3 MB) ↗</a>
+        </section>
+
+        <section class="video-card" id="macos">
+            <h2>macOS Demo (Native macOS App)</h2>
+            <p>Shows main window (no templates/prompts), Settings (Offline HD Model Ready 3.0 GB, one-time $9.99 Pro upgrade, no login/community), local image import, offline Metal 1× enhancement (3.5s), before/after comparison, and the standard macOS Share menu only.</p>
+            <video controls playsinline preload="metadata">
+                <source src="/assets/framesharp/framesharp-mac-demo.mp4" type="video/mp4">
+                <track kind="captions" src="/assets/framesharp/framesharp-mac-demo.vtt" srclang="en" label="English" default>
+            </video>
+            <a class="direct-link" href="/assets/framesharp/framesharp-mac-demo.mp4">Direct MP4 link (framesharp-mac-demo.mp4 · 1.9 MB) ↗</a>
+        </section>
+    </main>
+
+    <footer class="wrap">
+        <a href="/">© 2026 Artligent</a>
+        <div class="links">
+            <a href="/framesharp.html">Overview</a>
+            <a href="/framesharp-support.html">Support</a>
+            <a href="/framesharp-privacy.html">Privacy</a>
+        </div>
+    </footer>
+</body>
+</html>

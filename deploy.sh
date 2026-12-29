@@ -31,6 +31,8 @@ LOCAL_PATH="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 EXCLUDES=(
   --exclude=.git
   --exclude=.gitignore
+  --exclude=.commandcode
+  --exclude=appstore-scan
   --exclude=.workbuddy
   --exclude=.DS_Store
   --exclude=deploy.sh
@@ -62,6 +64,7 @@ command -v rsync >/dev/null || die "本机没有 rsync"
 
 LOCAL_FILES=$(cd "$LOCAL_PATH" && find . -type f \
   -not -path './.git/*' -not -path './.workbuddy/*' \
+  -not -path './.commandcode/*' -not -path './appstore-scan/*' -not -name '.gitignore' -not -name 'README.md' \
   -not -name '.DS_Store' -not -name 'deploy.sh' | wc -l | tr -d ' ')
 echo "本地待发布文件: ${LOCAL_FILES} 个"
 echo "目标: ${REMOTE}:${REMOTE_PATH}"
@@ -126,7 +129,7 @@ step "4/5 源站自检（模拟 Cloudflare 回源 / 期望 200）"
 ssh "${SSH_OPTS[@]}" "$REMOTE" "
   printf '    %-20s ' '/ (直连,期望301)'
   curl -s -o /dev/null -w '%{http_code}\n' -H 'Host: artligent.com' 'http://127.0.0.1/'
-  for p in / /index.html /beingtime.html /beingtime-cn.html /lifetime.html /privacy.html; do
+  for p in / /index.html /beingtime.html /beingtime-cn.html /lifetime.html /privacy.html /hueecho{,-support,-privacy}{,-cn}.html; do
     printf '    %-20s ' \"\$p\"
     curl -s -o /dev/null -w '%{http_code}\n' -H 'Host: artligent.com' \
       -H 'CF-Connecting-IP: 203.0.113.9' -H 'X-Forwarded-Proto: https' \"http://127.0.0.1\$p\"
@@ -138,6 +141,7 @@ step "5/5 外部验证（经 Cloudflare）"
 FAIL=0
 for p in / /index.html /beingtime.html /beingtime-cn.html \
          /privacy.html /privacy-cn.html /support.html /support-cn.html \
+         /hueecho{,-support,-privacy}{,-cn}.html /css/hueecho.css /js/hueecho.js /assets/hueecho/look1.webp \
          /terms.html /vsep.html /vsep-cn.html /sitemap.xml /robots.txt; do
   CODE=$(curl -s -o /dev/null -w '%{http_code}' --max-time 25 "https://artligent.com${p}" || echo "000")
   printf '    %-22s %s\n' "$p" "$CODE"

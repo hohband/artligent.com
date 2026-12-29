@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrameSharp · Offline Photo &amp; Video Super-Resolution | Artligent</title>
+    <meta name="description" content="Upscale and denoise photos and videos up to 4× completely offline on iPhone and Mac with Apple Silicon Metal. No cloud uploads, no accounts, no subscriptions.">
+    <link rel="canonical" href="https://artligent.com/framesharp.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/framesharp.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/framesharp-cn.html">
+    <link rel="icon" type="image/png" href="/assets/framesharp/icon.png">
+    <link rel="stylesheet" href="/css/framesharp.css">
+</head>
+<body>
+    <header>
+        <nav class="wrap" aria-label="FrameSharp">
+            <a href="/" class="brand"><span aria-hidden="true">A</span>Artligent</a>
+            <div class="links">
+                <a href="/framesharp.html" aria-current="page">Overview</a>
+                <a href="/framesharp-support.html">Support</a>
+                <a href="/framesharp-privacy.html">Privacy</a>
+            </div>
+            <a href="/framesharp-cn.html" lang="zh-CN" class="language" hreflang="zh-CN">
+                <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/>
+                </svg>
+                中文
+            </a>
+        </nav>
+    </header>
+
+    <main class="wrap">
+        <section class="hero">
+            <div>
+                <div class="identity">
+                    <img src="/assets/framesharp/icon.png" width="52" height="52" alt="">
+                    FrameSharp
+                </div>
+                <h1>Restore crisp<br>details <span>offline.</span></h1>
+                <p>Enhance and upscale your own photos and videos up to 4× directly on iPhone and Mac using Apple Silicon Metal. No text prompts, no cloud uploads, no accounts.</p>
+                <div class="hero-actions">
+                    <a class="action" href="#features">Explore features <span aria-hidden="true">↓</span></a>
+                    <a class="action-secondary" href="/framesharp-support.html">Support &amp; FAQ</a>
+                </div>
+                <small>iOS 17+ &amp; macOS 14+ · 1× Free Forever · Pro $9.99 One-Time</small>
+            </div>
+            <figure class="demo">
+                <div class="scene" id="compare">
+                    <img src="/assets/framesharp/demo-lr.png" alt="Original low-resolution frame before enhancement">
+                    <img class="sr" id="sr-img" src="/assets/framesharp/demo-sr.png" alt="Enhanced frame after FrameSharp super-resolution">
+                    <span class="label before">Original</span>
+                    <span class="label after">FrameSharp</span>
+                    <span class="divider" id="divider" aria-hidden="true"></span>
+                    <span class="handle" id="handle" aria-hidden="true">↔</span>
+                    <input id="slider" type="range" min="0" max="100" value="50" aria-label="Compare original and enhanced frame">
+                </div>
+                <figcaption>Drag the slider to compare original vs. locally enhanced output</figcaption>
+            </figure>
+        </section>
+
+        <section class="section" id="features">
+            <h2>Focused, private restoration</h2>
+            <p>FrameSharp is a single-purpose restoration utility powered by the local ReCaVSR Metal engine — designed solely to sharpen, denoise, and upscale media you already own.</p>
+            <div class="grid">
+                <div class="card">
+                    <span class="badge">Free Forever</span>
+                    <h3>1× Clarity &amp; Denoise</h3>
+                    <p>Remove compression artifacts and noise at original resolution for both photos and videos, completely free with no watermarks.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">Pro · $9.99 Once</span>
+                    <h3>2× &amp; 4× HD Upscaling</h3>
+                    <p>One-time non-consumable purchase unlocks 2× and 4× super-resolution forever. No subscriptions, no recurring charges.</p>
+                </div>
+                <div class="card">
+                    <span class="badge">100% On-Device</span>
+                    <h3>Zero Cloud Uploads</h3>
+                    <p>All computation runs locally on Apple Silicon Metal — even in Airplane Mode. No accounts, no tracking, and no public feeds.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="wrap">
+        <a href="/">© 2026 Artligent</a>
+        <div class="links">
+            <a href="/framesharp.html" aria-current="page">Overview</a>
+            <a href="/framesharp-support.html">Support</a>
+            <a href="/framesharp-privacy.html">Privacy</a>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const slider = document.getElementById('slider');
+            const srImg = document.getElementById('sr-img');
+            const divider = document.getElementById('divider');
+            const handle = document.getElementById('handle');
+            if (!slider || !srImg || !divider || !handle) return;
+            const update = () => {
+                const v = slider.value + '%';
+                srImg.style.clipPath = 'inset(0 0 0 ' + v + ')';
+                divider.style.left = v;
+                handle.style.left = v;
+            };
+            slider.addEventListener('input', update);
+            update();
+        })();
+    </script>
+</body>
+</html>

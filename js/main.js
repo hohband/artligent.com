@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', function() {
     window.addEventListener('scroll', highlightNav);
 
     // Support page navigation
-    const supportNavItems = document.querySelectorAll('.support-nav-item');
+    const supportNavItems = document.querySelectorAll('.support-nav-item[href^="#"]');
     const supportBlocks = document.querySelectorAll('.support-block');
 
     supportNavItems.forEach(item => {

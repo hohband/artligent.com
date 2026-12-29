@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>借色 · HueEcho · 用参考图为照片和视频调色 | Artligent</title>
+    <meta name="description" content="在 iPhone 上用参考图为照片和视频调色。切换八种风格，拖动对比海岸原片与调色效果。">
+    <link rel="canonical" href="https://artligent.com/hueecho-cn.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/hueecho.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/hueecho-cn.html">
+    <link rel="icon" type="image/webp" href="/assets/hueecho/icon.webp">
+    <link rel="stylesheet" href="/css/hueecho.css">
+    <script defer src="/js/hueecho.js"></script>
+</head>
+<body class="product">
+    <header>
+        <nav class="wrap" aria-label="借色 · HueEcho">
+            <a href="/index-cn.html" class="brand"><span aria-hidden="true">A</span>Artligent</a>
+            <div class="links">
+                <a href="/hueecho-cn.html" aria-current="page">产品介绍</a>
+                <a href="/hueecho-support-cn.html">使用帮助</a>
+                <a href="/hueecho-privacy-cn.html">隐私政策</a>
+            </div>
+            <a href="/hueecho.html" lang="en" class="language" hreflang="en">
+                <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/>
+                </svg>
+                English
+            </a>
+        </nav>
+    </header>
+    <main class="wrap">
+        <section class="hero">
+            <div class="intro">
+                <div class="identity"><img src="/assets/hueecho/icon.webp" width="52" height="52" alt="">借色 · HueEcho</div>
+                <h1>喜欢它的颜色<br><span>就借过来</span></h1>
+                <p>选一张参考图，把落日的暖橙或霓虹的冷蓝带到照片和视频里。调色在 iPhone 上完成，无需上传原片。</p>
+                <a class="action" href="#workflow">看看怎么用 <span aria-hidden="true">↓</span></a>
+                <small>即将登陆 App Store · iOS 26 及以上</small>
+            </div>
+            <figure class="demo">
+                <div class="scene">
+                    <img src="/assets/hueecho/coast.webp" alt="日光下的海岸小镇">
+                    <img id="result" src="/assets/hueecho/look1.webp" alt="套用参考图色调后的海岸">
+                    <span class="before">原片</span>
+                    <span class="after" aria-live="polite">落日</span>
+                    <span class="divider" aria-hidden="true">
+                        <svg viewBox="0 0 40 40" stroke="currentColor" stroke-width="2" fill="none"><path d="m16 15-5 5 5 5m8-10 5 5-5 5"/></svg>
+                    </span>
+                    <input type="range" min="0" max="100" value="42" aria-label="原片显示比例" hidden>
+                </div>
+                <figcaption hidden>选择风格，左右拖动分界线对比</figcaption>
+                <div class="styles" role="group" aria-label="参考风格" hidden>
+                    <button type="button" aria-pressed="true" data-src="/assets/hueecho/look1.webp"><img src="/assets/hueecho/style1.webp" alt="">落日</button>
+                    <button type="button" aria-pressed="false" data-src="/assets/hueecho/look2.webp"><img src="/assets/hueecho/style2.webp" alt="">海盐</button>
+                    <button type="button" aria-pressed="false" data-src="/assets/hueecho/look3.webp"><img src="/assets/hueecho/style3.webp" alt="">森野</button>
+                    <button type="button" aria-pressed="false" data-src="/assets/hueecho/look4.webp"><img src="/assets/hueecho/style4.webp" alt="">暮樱</button>
+                    <button type="button" aria-pressed="false" data-src="/assets/hueecho/look5.webp"><img src="/assets/hueecho/style5.webp" alt="">霓虹</button>
+                    <button type="button" aria-pressed="false" data-src="/assets/hueecho/look6.webp"><img src="/assets/hueecho/style6.webp" alt="">麦浪</button>
+                    <button type="button" aria-pressed="false" data-src="/assets/hueecho/look7.webp"><img src="/assets/hueecho/style7.webp" alt="">银盐</button>
+                    <button type="button" aria-pressed="false" data-src="/assets/hueecho/look8.webp"><img src="/assets/hueecho/style8.webp" alt="">赤沙</button>
+                </div>
+                <p class="error" role="alert" hidden>预览加载失败，请重新选择风格。</p>
+            </figure>
+        </section>
+        <section id="workflow">
+            <h2>在 iPhone 上调色</h2>
+            <p>支持简体中文、英语、法语、德语、日语、韩语、西班牙语、葡萄牙语和阿拉伯语。无需账号，本机素材可离线处理。</p>
+            <div class="gallery">
+                <figure>
+                    <img loading="lazy" src="/assets/hueecho/zh-01-Compare.webp" alt="原片与落日风格分屏对比" width="600" height="1304">
+                    <figcaption>
+                        <h3>导入照片或视频</h3>
+                        <p>从相册中选择原片，或用内置的海岸照片试试。</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img loading="lazy" src="/assets/hueecho/zh-02-Style.webp" alt="森野风格和调色强度滑杆" width="600" height="1304">
+                    <figcaption>
+                        <h3>选一张参考图</h3>
+                        <p>试试八种内置风格，或用自己的照片。拖动滑杆，调整色彩浓淡。</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img loading="lazy" src="/assets/hueecho/zh-04-Export.webp" alt="照片导出格式与保存选项" width="600" height="1304">
+                    <figcaption>
+                        <h3>导出新副本</h3>
+                        <p>照片可按原尺寸导出 JPEG 或 PNG，视频导出为 MP4。原片保持不变。</p>
+                    </figcaption>
+                </figure>
+            </div>
+            <a class="action" href="/hueecho-support-cn.html">查看使用帮助 <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer class="wrap">
+        <a href="/index-cn.html">© 2026 Artligent</a>
+        <div class="links">
+                <a href="/hueecho-cn.html" aria-current="page">产品介绍</a>
+                <a href="/hueecho-support-cn.html">使用帮助</a>
+                <a href="/hueecho-privacy-cn.html">隐私政策</a>
+        </div>
+    </footer>
+</body>
+</html>

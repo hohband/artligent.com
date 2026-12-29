@@ -650,7 +650,7 @@ img {
 
 .support-grid {
     display: grid;
-    grid-template-columns: 240px 1fr;
+    grid-template-columns: 240px minmax(0, 1fr);
     gap: 60px;
 }
 
@@ -775,7 +775,7 @@ img {
 /* Contact */
 .contact-options {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(min(245px, 100%), 1fr));
     gap: 24px;
     margin-bottom: 40px;
 }
@@ -806,6 +806,7 @@ img {
 }
 
 .contact-card a {
+    overflow-wrap: anywhere;
     font-weight: 600;
 }
 
@@ -927,7 +928,7 @@ img {
     }
 
     .support-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .support-nav {
@@ -1046,7 +1047,7 @@ img {
     top: calc(100% + 12px);
     left: 50%;
     transform: translateX(-50%) translateY(-6px);
-    min-width: 240px;
+    width: 300px;
     background: white;
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-xl);
@@ -1169,9 +1170,9 @@ img {
 
 .products-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 32px;
-    max-width: 900px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1152px;
     margin: 0 auto;
 }
 
@@ -1205,6 +1206,21 @@ img {
     background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
 }
 
+.product-card-visual.hueecho {
+    background: linear-gradient(#08121b30, #08121b66),
+                linear-gradient(90deg, transparent 49.7%, #fff 49.7% 50.3%, transparent 50.3%),
+                url("/assets/hueecho/look1.webp") center / cover;
+}
+
+.product-card-visual.hueecho::before {
+    background: linear-gradient(#08121b30, #08121b66), url("/assets/hueecho/coast.webp") center / cover;
+    clip-path: inset(0 50.3% 0 0);
+}
+
+.product-card-visual.framesharp {
+    background: linear-gradient(135deg, #0a0a0d 0%, #1c1917 55%, #78350f 100%);
+}
+
 .product-card-visual.lifetime {
     background: linear-gradient(135deg, #0c0a12 0%, #2a2438 60%, #3a2f1a 100%);
 }
@@ -1217,7 +1233,7 @@ img {
 }
 
 .product-card-initial {
-    font-size: 4rem;
+    font-size: min(5vw, 3.6rem);
     font-weight: 800;
     color: rgba(255, 255, 255, 0.95);
     letter-spacing: -0.02em;
@@ -1390,7 +1406,15 @@ img {
     color: rgba(242, 237, 228, 0.7);
 }
 
+@media (min-width: 769px) and (max-width: 1060px) {
+    .products-grid { gap: 16px; }
+    .product-card-body { padding: 20px; }
+    .product-card-initial { font-size: 2.5rem; }
+}
+
 @media (max-width: 768px) {
+    .product-card-initial { font-size: min(13vw, 3.6rem); }
+    .nav-links.active { max-height: calc(100dvh - 72px); overflow-y: auto; }
     .products-grid {
         grid-template-columns: 1fr;
     }
@@ -1411,6 +1435,7 @@ img {
 
     .nav-item-dropdown .dropdown-menu {
         position: static;
+        width: 100%;
         transform: none;
         opacity: 1;
         visibility: visible;
