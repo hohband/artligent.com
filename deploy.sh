@@ -37,6 +37,7 @@ EXCLUDES=(
   --exclude=.DS_Store
   --exclude=deploy.sh
   --exclude=indexnow.sh
+  --exclude=marketing
   --exclude=README.md
 )
 
@@ -146,6 +147,8 @@ for p in / /index.html /beingtime.html /beingtime-cn.html \
          /terms.html /vsep.html /vsep-cn.html /sitemap.xml /robots.txt \
          /llms.txt /llms-full.txt /favicon.svg /js/analytics.js \
          /7808fe6ccdefefb127cfbb41cf1fa2bd.txt \
+         /guides/offline-vocal-remover-iphone.html /guides/offline-vocal-remover-iphone-cn.html \
+         /guides/offline-video-upscaler-mac-iphone.html /guides/offline-video-upscaler-mac-iphone-cn.html \
          /assets/og/artligent.png /assets/og/vsep.png /assets/og/hueecho.png /assets/og/framesharp.png /assets/og/beingtime.png; do
   CODE=$(curl -s -o /dev/null -w '%{http_code}' --max-time 25 "https://artligent.com${p}" || echo "000")
   printf '    %-22s %s\n' "$p" "$CODE"

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 离线 AI 人声分离工具对比（不上传云端）| Artligent</title>
+    <meta name="description" content="对比云端人声分离网页/App 与 iPhone 本地 CoreML 离线处理：了解为什么本地人声分离更能保护隐私、飞行模式可用、无需排队上传。">
+    <link rel="canonical" href="https://artligent.com/guides/offline-vocal-remover-iphone-cn.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/guides/offline-vocal-remover-iphone.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/offline-vocal-remover-iphone-cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/offline-vocal-remover-iphone.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/og/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artligent">
+    <meta property="og:title" content="iPhone 离线 AI 人声分离工具对比（不上传云端）">
+    <meta property="og:description" content="云端提取伴奏 vs. iPhone 本地 CoreML：用 VSep 私密、快速地分离纯人声与伴奏。">
+    <meta property="og:url" content="https://artligent.com/guides/offline-vocal-remover-iphone-cn.html">
+    <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="iPhone 离线 AI 人声分离工具对比（不上传云端）">
+    <meta name="twitter:description" content="对比云端人声分离工具与 iPhone 本地 CoreML 离线处理，断网也能提取伴奏与纯人声。">
+    <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
+    <link rel="stylesheet" href="/css/style.css?v=20261229">
+    <style>
+        .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
+        .guide-article h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.25; margin-bottom: 18px; }
+        .guide-lead { font-size: 1.08rem; color: var(--text-light); margin-bottom: 32px; }
+        .guide-article h2 { font-size: 1.4rem; margin: 38px 0 14px; }
+        .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
+        .guide-article ul { padding-left: 22px; margin-bottom: 18px; }
+        .guide-table { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 0.95rem; }
+        .guide-table th, .guide-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; }
+        .guide-table th { background: var(--bg-light); color: var(--text); font-weight: 600; }
+        .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
+        .guide-cta h3 { margin-bottom: 8px; }
+        .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "iPhone 离线 AI 人声分离工具对比（不上传云端）",
+      "description": "对比云端人声分离网页/App 与 iPhone 本地 CoreML 离线处理。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
+      "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://artligent.com/guides/offline-vocal-remover-iphone-cn.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "iPhone 能不能完全离线分离人声和伴奏？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。VSep 基于 Apple CoreML 在 iPhone 本地运行 AI 模型，无需联网、不上传音频到服务器即可完成人声与伴奏分离。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么推荐本地人声分离而不是云端网页？",
+          "acceptedAnswer": { "@type": "Answer", "text": "本地处理可保护未发布的原创 Demo 和个人录音不离开手机，飞行模式可用，无需排队上传，也没有弹窗广告。" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://artligent.com/index-cn.html" },
+        { "@type": "ListItem", "position": 2, "name": "VSep", "item": "https://artligent.com/vsep-cn.html" },
+        { "@type": "ListItem", "position": 3, "name": "iPhone 离线人声分离指南", "item": "https://artligent.com/guides/offline-vocal-remover-iphone-cn.html" }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="/js/analytics.js?v=20261230c"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="/index-cn.html" class="logo"><div class="logo-icon">A</div><span>Artligent</span></a>
+            <ul class="nav-links">
+                <li><a href="/vsep-cn.html">VSep</a></li>
+                <li><a href="/support-cn.html">支持</a></li>
+                <li><a href="/guides/offline-vocal-remover-iphone.html">English</a></li>
+                <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">下载 VSep</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article class="guide-article">
+            <span class="guide-kicker">指南 · 音频与隐私</span>
+            <h1>iPhone 离线 AI 人声分离工具对比（不上传云端）</h1>
+            <p class="guide-lead"><strong>结论先行：</strong>如果你希望在 iPhone 上把歌曲拆成纯人声与伴奏，同时<strong>不把音频上传到任何第三方服务器</strong>，<strong>VSep</strong> 通过 Apple CoreML 实现 100% 本地推理，飞行模式下同样可用。</p>
+
+            <h2>本地 CoreML 与云端人声分离工具对比</h2>
+            <table class="guide-table">
+                <thead>
+                    <tr>
+                        <th>对比维度</th>
+                        <th>VSep（iPhone 本地）</th>
+                        <th>常见云端网页 / App</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>音频处理位置</td>
+                        <td>100% 本地 CoreML</td>
+                        <td>上传至远端服务器</td>
+                    </tr>
+                    <tr>
+                        <td>断网 / 飞行模式</td>
+                        <td>支持</td>
+                        <td>不支持</td>
+                    </tr>
+                    <tr>
+                        <td>是否需要注册账号</td>
+                        <td>不需要</td>
+                        <td>通常需要登录</td>
+                    </tr>
+                    <tr>
+                        <td>上传等待与排队</td>
+                        <td>无上传，立即开始</td>
+                        <td>受网速与服务器队列影响</td>
+                    </tr>
+                    <tr>
+                        <td>广告与追踪</td>
+                        <td>无</td>
+                        <td>免费版常见广告或限额</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>哪些场景最适合离线人声分离</h2>
+            <ul>
+                <li><strong>唱歌 / 翻唱练歌</strong>：快速提取冷门歌曲的伴奏或消音轨。</li>
+                <li><strong>原创音乐人与词曲作者</strong>：未发布的 Demo 和灵感录音不离开自己的手机。</li>
+                <li><strong>混音 / 剪辑创作者</strong>：在没有 Wi-Fi 的外出场景也能随时提取清唱素材。</li>
+            </ul>
+
+            <h2>常见问题</h2>
+            <p><strong>iPhone 能不能完全离线分离人声和伴奏？</strong><br>可以。VSep 内置 CoreML 模型，全程在手机本地运行，音频不会离开设备。</p>
+            <p><strong>VSep 如何收费？</strong><br>App Store 可免费下载体验，含可选的应用内购买解锁高级功能。</p>
+
+            <div class="guide-cta">
+                <h3>在 iPhone 上体验 VSep</h3>
+                <p>隐私安全的本地 AI 人声分离 — 不上传、无广告、无需登录。</p>
+                <div class="guide-cta-actions">
+                    <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">前往 App Store 下载</a>
+                    <a href="/vsep-cn.html" class="btn btn-secondary">了解 VSep 详情</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artligent. <a href="/index-cn.html">首页</a> · <a href="/vsep-cn.html">VSep</a> · <a href="/privacy-cn.html">隐私政策</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

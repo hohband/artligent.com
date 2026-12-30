@@ -13,6 +13,11 @@ Contact: hohband003@163.com
 - [FrameSharp (清帧)](https://artligent.com/framesharp.html) ([中文](https://artligent.com/framesharp-cn.html)) — Coming Soon (iOS 17+ & macOS 14+). Offline photo and video denoising and super-resolution up to 4× powered by Apple Silicon Metal. 1× clarity & denoise is free forever; Pro ($9.99 USD one-time purchase) unlocks 2× and 4× HD upscaling.
 - [BeingTime](https://artligent.com/beingtime.html) ([中文](https://artligent.com/beingtime-cn.html)) — Coming Soon (Free, no in-app purchases). A mindful life countdown showing remaining years, months, weeks, and days with daily philosopher quotes. Works fully offline and stores data only on-device.
 
+## Guides & Comparisons
+
+- [Best Offline AI Vocal Remover for iPhone (EN)](https://artligent.com/guides/offline-vocal-remover-iphone.html) | [iPhone 离线人声分离指南 (中文)](https://artligent.com/guides/offline-vocal-remover-iphone-cn.html)
+- [Offline 4× Photo & Video Upscaler for Mac & iPhone (EN)](https://artligent.com/guides/offline-video-upscaler-mac-iphone.html) | [Mac 与 iPhone 离线视频超分指南 (中文)](https://artligent.com/guides/offline-video-upscaler-mac-iphone-cn.html)
+
 ## Support & Documentation
 
 - [Help Center & FAQ (EN)](https://artligent.com/support.html) | [帮助中心 (中文)](https://artligent.com/support-cn.html)

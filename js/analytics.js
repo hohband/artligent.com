@@ -129,6 +129,12 @@
                     page_path: location.pathname,
                     language: isZh ? 'zh-Hans' : 'en'
                 });
+            } else if (a.hasAttribute('data-waitlist')) {
+                trackEvent('waitlist_click', {
+                    product: a.getAttribute('data-waitlist'),
+                    page_path: location.pathname,
+                    language: isZh ? 'zh-Hans' : 'en'
+                });
             } else if (/^mailto:/i.test(href)) {
                 trackEvent('support_contact', {
                     page_path: location.pathname
