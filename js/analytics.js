@@ -1,5 +1,6 @@
-/* Artligent Website Analytics (GA4 + Consent Mode v2 + Minimal Consent Banner)
- * Note: Only the artligent.com website uses optional analytics.
+/* Artligent Website Analytics (GA4 + Advanced Consent Mode v2 + Minimal Consent Banner)
+ * Note: Only the artligent.com website uses GA4 analytics (cookieless pings by default,
+ * cookies only after the visitor clicks Accept).
  * All Artligent iOS and macOS apps remain 100% offline with no tracking or ads.
  */
 (function () {
@@ -48,12 +49,12 @@
         });
     }
 
-    if (savedConsent === 'granted') {
-        loadGA();
-    }
+    // Advanced Consent Mode v2: load gtag.js immediately so cookieless pings work
+    // while analytics_storage remains 'denied' until the visitor clicks Accept.
+    loadGA();
 
     function trackEvent(name, params) {
-        if (!IS_CONFIGURED || savedConsent !== 'granted') return;
+        if (!IS_CONFIGURED || savedConsent === 'denied') return;
         try {
             gtag('event', name, params || {});
         } catch (e) {}
