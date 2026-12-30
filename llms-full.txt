@@ -1,0 +1,51 @@
+# Artligent — Full Reference for AI Assistants & Search Engines
+
+## Brand Overview
+
+- **Name**: Artligent
+- **Website**: https://artligent.com/
+- **Chinese Homepage**: https://artligent.com/index-cn.html
+- **Contact Email**: hohband003@163.com
+- **Core Philosophy**: Build thoughtful, privacy-first intelligent apps for Apple devices. All apps process user media and personal inputs locally on-device with no cloud uploads, no ads, and no user accounts.
+
+## Product Comparison
+
+| Product | Status | Platforms | Category | Pricing | Offline / Privacy |
+| --- | --- | --- | --- | --- | --- |
+| **VSep** | Available Now | iOS | Music / Audio Utility | Free download with optional in-app purchases | 100% on-device CoreML; audio never leaves device |
+| **HueEcho (借色)** | Coming Soon | iOS 26+ | Photo & Video | TBD at App Store launch | 100% on-device color matching; no sign-in or uploads |
+| **FrameSharp (清帧)** | Coming Soon | iOS 17+ & macOS 14+ | Photo & Video | 1× Free Forever; Pro $9.99 USD one-time purchase (no subscription) | 100% on-device Apple Silicon Metal (ReCaVSR); works in Airplane Mode |
+| **BeingTime** | Coming Soon | iOS | Lifestyle / Mindfulness | Completely free, no in-app purchases | 100% offline; personal inputs stored locally only |
+
+## Product Details
+
+### 1. VSep — AI Vocal Separation
+- **EN**: https://artligent.com/vsep.html
+- **ZH-CN**: https://artligent.com/vsep-cn.html
+- **App Store**: https://apps.apple.com/us/app/vsep/id6759715582
+- **Summary**: Separates vocals and instrumental music from any song in seconds using Apple's on-device CoreML framework. Ideal for creating karaoke backing tracks, extracting acapella vocals, and remixing. Works offline with complete privacy.
+
+### 2. HueEcho (借色) — Reference Photo & Video Color Matching
+- **EN**: https://artligent.com/hueecho.html
+- **ZH-CN**: https://artligent.com/hueecho-cn.html
+- **Support**: https://artligent.com/hueecho-support.html | https://artligent.com/hueecho-support-cn.html
+- **Privacy**: https://artligent.com/hueecho-privacy.html | https://artligent.com/hueecho-privacy-cn.html
+- **Summary**: Lets users pick any favorite reference photo (or choose from 8 built-in looks: Sunset, Sea salt, Forest, Blossom, Neon, Wheat, Silver, Dunes) and transfer its color mood onto photos and videos directly on iPhone. Includes a split-screen comparison slider and strength adjustment. Exports full-size JPEG/PNG photos or MP4 videos while keeping originals intact.
+- **Supported Languages**: English, Simplified Chinese, French, German, Japanese, Korean, Spanish, Portuguese, and Arabic.
+
+### 3. FrameSharp (清帧) — Offline Photo & Video Super-Resolution
+- **EN**: https://artligent.com/framesharp.html
+- **ZH-CN**: https://artligent.com/framesharp-cn.html
+- **Support**: https://artligent.com/framesharp-support.html | https://artligent.com/framesharp-support-cn.html
+- **Privacy**: https://artligent.com/framesharp-privacy.html | https://artligent.com/framesharp-privacy-cn.html
+- **Summary**: Single-purpose restoration utility powered by the local ReCaVSR Metal engine on iPhone (iOS 17+) and Mac (macOS 14+). Removes compression artifacts and noise at 1× resolution for free forever (no watermarks). FrameSharp Pro ($9.99 USD one-time non-consumable purchase, lifetime access, no subscription) unlocks 2× and 4× HD super-resolution for photos and videos.
+
+### 4. BeingTime — Mindful Life Countdown
+- **EN**: https://artligent.com/beingtime.html
+- **ZH-CN**: https://artligent.com/beingtime-cn.html
+- **Summary**: Turns remaining years, months, weeks, and days into a calm visual reminder to live with intention. Sends a daily quote from philosophers and thinkers around the world at 9 AM. Stores birth date, region, gender, and life-expectancy preference strictly on-device. Completely free with no in-app purchases.
+
+## Privacy Distinction: Apps vs. Website
+
+- **iOS / macOS Apps**: Do NOT integrate third-party analytics, advertising SDKs, or tracking pixels. Do NOT collect or upload user media, audio, or personal data.
+- **Website (artligent.com)**: Uses optional, consent-gated Google Analytics 4 with IP anonymization and disabled advertising signals solely to understand aggregate site traffic and improve documentation.

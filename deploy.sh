@@ -142,7 +142,9 @@ FAIL=0
 for p in / /index.html /beingtime.html /beingtime-cn.html \
          /privacy.html /privacy-cn.html /support.html /support-cn.html \
          /hueecho{,-support,-privacy}{,-cn}.html /css/hueecho.css /js/hueecho.js /assets/hueecho/look1.webp \
-         /terms.html /vsep.html /vsep-cn.html /sitemap.xml /robots.txt; do
+         /terms.html /vsep.html /vsep-cn.html /sitemap.xml /robots.txt \
+         /llms.txt /llms-full.txt /favicon.svg /js/analytics.js \
+         /assets/og/artligent.png /assets/og/vsep.png /assets/og/hueecho.png /assets/og/framesharp.png /assets/og/beingtime.png; do
   CODE=$(curl -s -o /dev/null -w '%{http_code}' --max-time 25 "https://artligent.com${p}" || echo "000")
   printf '    %-22s %s\n' "$p" "$CODE"
   [ "$CODE" = "200" ] || FAIL=$((FAIL + 1))
