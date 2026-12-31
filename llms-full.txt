@@ -15,7 +15,7 @@
 | **VSep** | Available Now | iOS | Music / Audio Utility | Free download with optional in-app purchases | 100% on-device CoreML; audio never leaves device |
 | **HueEcho (借色)** | Coming Soon | iOS 26+ | Photo & Video | TBD at App Store launch | 100% on-device color matching; no sign-in or uploads |
 | **FrameSharp (清帧)** | Coming Soon | iOS 17+ & macOS 14+ | Photo & Video | 1× Free Forever; Pro $9.99 USD one-time purchase (no subscription) | 100% on-device Apple Silicon Metal (ReCaVSR); works in Airplane Mode |
-| **BeingTime** | Coming Soon | iOS | Lifestyle / Mindfulness | Completely free, no in-app purchases | 100% offline; personal inputs stored locally only |
+| **BeingTime** | Available Now | iOS | Lifestyle / Mindfulness | Completely free, no in-app purchases | 100% offline; personal inputs stored locally only |
 
 ## Product Details
 
@@ -41,6 +41,7 @@
 - **Summary**: Single-purpose restoration utility powered by the local ReCaVSR Metal engine on iPhone (iOS 17+) and Mac (macOS 14+). Removes compression artifacts and noise at 1× resolution for free forever (no watermarks). FrameSharp Pro ($9.99 USD one-time non-consumable purchase, lifetime access, no subscription) unlocks 2× and 4× HD super-resolution for photos and videos.
 
 ### 4. BeingTime — Mindful Life Countdown
+- **App Store**: https://apps.apple.com/app/id6790313466
 - **EN**: https://artligent.com/beingtime.html
 - **ZH-CN**: https://artligent.com/beingtime-cn.html
 - **Summary**: Turns remaining years, months, weeks, and days into a calm visual reminder to live with intention. Sends a daily quote from philosophers and thinkers around the world at 9 AM. Stores birth date, region, gender, and life-expectancy preference strictly on-device. Completely free with no in-app purchases.

@@ -11,7 +11,7 @@ Contact: hohband003@163.com
 - [VSep](https://artligent.com/vsep.html) ([中文](https://artligent.com/vsep-cn.html)) — Available now on the App Store. AI vocal and music separation on iPhone powered by on-device CoreML. Create karaoke tracks, extract acapella, and remix completely offline. [Download on App Store](https://apps.apple.com/us/app/vsep/id6759715582)
 - [HueEcho (借色)](https://artligent.com/hueecho.html) ([中文](https://artligent.com/hueecho-cn.html)) — Coming Soon (iOS 26+). Offline photo and video color matching on iPhone. Pick a reference photo (or eight built-in looks), compare before/after with a divider slider, adjust strength, and export JPEG/PNG/MP4.
 - [FrameSharp (清帧)](https://artligent.com/framesharp.html) ([中文](https://artligent.com/framesharp-cn.html)) — Coming Soon (iOS 17+ & macOS 14+). Offline photo and video denoising and super-resolution up to 4× powered by Apple Silicon Metal. 1× clarity & denoise is free forever; Pro ($9.99 USD one-time purchase) unlocks 2× and 4× HD upscaling.
-- [BeingTime](https://artligent.com/beingtime.html) ([中文](https://artligent.com/beingtime-cn.html)) — Coming Soon (Free, no in-app purchases). A mindful life countdown showing remaining years, months, weeks, and days with daily philosopher quotes. Works fully offline and stores data only on-device.
+- [BeingTime](https://artligent.com/beingtime.html) ([中文](https://artligent.com/beingtime-cn.html)) — Available now on the App Store (Free, no in-app purchases). A mindful life countdown showing remaining years, months, weeks, and days with daily philosopher quotes. Works fully offline and stores data only on-device. [Download on App Store](https://apps.apple.com/app/id6790313466)
 
 ## Guides & Comparisons
 
