@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://artligent.com/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://artligent.com/index-cn.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/" />
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://artligent.com/vsep.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/vsep.html" />
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://artligent.com/vsep-cn.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/vsep.html" />
@@ -201,7 +201,7 @@
   </url>
   <url>
     <loc>https://artligent.com/guides/offline-vocal-remover-iphone.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/offline-vocal-remover-iphone.html" />
@@ -210,12 +210,66 @@
   </url>
   <url>
     <loc>https://artligent.com/guides/offline-vocal-remover-iphone-cn.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/offline-vocal-remover-iphone.html" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/offline-vocal-remover-iphone-cn.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/offline-vocal-remover-iphone.html" />
+  </url>
+  <url>
+    <loc>https://artligent.com/guides/karaoke-track-maker-iphone.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/karaoke-track-maker-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/karaoke-track-maker-iphone-cn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/karaoke-track-maker-iphone.html" />
+  </url>
+  <url>
+    <loc>https://artligent.com/guides/karaoke-track-maker-iphone-cn.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/karaoke-track-maker-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/karaoke-track-maker-iphone-cn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/karaoke-track-maker-iphone.html" />
+  </url>
+  <url>
+    <loc>https://artligent.com/guides/extract-acapella-iphone.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/extract-acapella-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/extract-acapella-iphone-cn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/extract-acapella-iphone.html" />
+  </url>
+  <url>
+    <loc>https://artligent.com/guides/extract-acapella-iphone-cn.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/extract-acapella-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/extract-acapella-iphone-cn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/extract-acapella-iphone.html" />
+  </url>
+  <url>
+    <loc>https://artligent.com/guides/make-instrumental-iphone.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/make-instrumental-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/make-instrumental-iphone-cn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/make-instrumental-iphone.html" />
+  </url>
+  <url>
+    <loc>https://artligent.com/guides/make-instrumental-iphone-cn.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://artligent.com/guides/make-instrumental-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/make-instrumental-iphone-cn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/make-instrumental-iphone.html" />
   </url>
   <url>
     <loc>https://artligent.com/guides/offline-video-upscaler-mac-iphone.html</loc>

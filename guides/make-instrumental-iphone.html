@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Make an Instrumental Version of a Song on iPhone | Artligent</title>
+    <meta name="description" content="Make an instrumental version of a song on iPhone without uploading audio. Remove the vocal on-device with VSep and export a 44.1 kHz WAV backing track.">
+    <link rel="canonical" href="https://artligent.com/guides/make-instrumental-iphone.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/guides/make-instrumental-iphone.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/make-instrumental-iphone-cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/make-instrumental-iphone.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/og/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artligent">
+    <meta property="og:title" content="How to Make an Instrumental Version of a Song on iPhone">
+    <meta property="og:description" content="Remove the vocal on iPhone and export an instrumental WAV. On-device processing, no upload.">
+    <meta property="og:url" content="https://artligent.com/guides/make-instrumental-iphone.html">
+    <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Make an Instrumental Version of a Song on iPhone">
+    <meta name="twitter:description" content="Remove the vocal on iPhone and export an instrumental WAV.">
+    <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
+    <link rel="stylesheet" href="/css/style.css?v=20270101">
+    <style>
+        .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
+        .guide-article h1 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.18; margin-bottom: 18px; }
+        .guide-lead { font-size: 1.125rem; color: var(--text-light); margin-bottom: 32px; }
+        .guide-article h2 { font-size: 1.5rem; margin: 40px 0 14px; }
+        .guide-article h3 { font-size: 1.15rem; margin: 28px 0 10px; }
+        .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
+        .guide-article ul, .guide-article ol { padding-left: 22px; margin-bottom: 18px; }
+        .guide-article a { text-decoration: underline; }
+        .guide-note { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0 28px; }
+        .guide-note p:last-child { margin-bottom: 0; }
+        .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
+        .guide-cta h3 { margin-bottom: 8px; }
+        .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+        .guide-updated { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Make an Instrumental Version of a Song on iPhone",
+      "description": "Make an instrumental version of a song on iPhone without uploading audio. Remove the vocal on-device with VSep and export a WAV backing track.",
+      "inLanguage": "en",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
+      "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://artligent.com/guides/make-instrumental-iphone.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I make an instrumental version of a song on iPhone?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Import a local MP3, AAC, or WAV into VSep, run on-device separation, and export the instrumental track as a 44.1 kHz stereo WAV." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an instrumental the same as a karaoke track?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Both names refer to the song with the lead vocal reduced or removed. VSep exports that file as the instrumental WAV." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I make an instrumental offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. After VSep is installed, separation works in Airplane Mode and the audio stays on the iPhone." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the instrumental include drums and bass together?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. VSep is a two-stem splitter. The instrumental contains everything that is not estimated as vocals. It does not export drums, bass, or guitar as separate files." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://artligent.com/" },
+        { "@type": "ListItem", "position": 2, "name": "VSep", "item": "https://artligent.com/vsep.html" },
+        { "@type": "ListItem", "position": 3, "name": "Make Instrumental Guide", "item": "https://artligent.com/guides/make-instrumental-iphone.html" }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="/js/analytics.js?v=20261230c"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="/" class="logo"><div class="logo-icon">A</div><span>Artligent</span></a>
+            <ul class="nav-links">
+                <li><a href="/vsep.html">VSep</a></li>
+                <li><a href="/support.html">Support</a></li>
+                <li><a href="/guides/make-instrumental-iphone-cn.html">中文</a></li>
+                <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">Download VSep</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <article class="guide-article">
+            <span class="guide-kicker">GUIDE · INSTRUMENTAL</span>
+            <h1>How to Make an Instrumental Version of a Song on iPhone</h1>
+            <p class="guide-updated">Updated January 2, 2027</p>
+            <p class="guide-lead"><strong>Short answer:</strong> To make an instrumental version on iPhone, import a local song, separate out the vocal, and export the instrumental WAV. <a href="/vsep.html">VSep</a> does this on the device. A typical 3–4 minute song takes about 30–60 seconds.</p>
+
+            <p>Musicians search for an instrumental when they want to practice a part, arrange a cover, or hear the band without the singer. Official instrumentals are uncommon, and many “instrumental” uploads online are unofficial or low quality. If you already have the song as a local file, you can make a working instrumental on the phone.</p>
+            <p>This guide is for that use: guitar, piano, bass, or production practice. If you mainly want to sing over the track, the <a href="/guides/karaoke-track-maker-iphone.html">karaoke guide</a> covers the same export with a singing workflow.</p>
+
+            <h2>What an instrumental version contains</h2>
+            <p>After a two-stem split, the instrumental is everything the model did not assign to the vocal. Drums, bass, guitars, keys, and other accompaniment stay together in one file. That is enough to loop a chorus, slow down a phrase in another app, or play along. It is not a multitrack session.</p>
+            <p>If you need drums and bass as separate files, VSep is the wrong tool. Use a four-stem or six-stem separator. If you only need the band without the lead vocal, the two-stem instrumental is the shorter path.</p>
+
+            <h2>How to make an instrumental on iPhone</h2>
+            <ol>
+                <li><strong>Use a local song file.</strong> Import MP3, AAC, or WAV from Music, Files, or the Share Sheet. Streaming-only tracks and DRM-protected iTunes purchases cannot be processed.</li>
+                <li><strong>Separate in VSep.</strong> Processing runs on the device with CoreML and works offline after install. Leave free storage for the exports.</li>
+                <li><strong>Export the instrumental.</strong> Save the stereo WAV at 44.1 kHz. Open it in Files, GarageBand, or a player that can loop a section.</li>
+                <li><strong>Check the parts you need to hear.</strong> If you are learning bass, listen to the low end. If you are learning guitar, check whether vocal bleed covers the riff you care about.</li>
+            </ol>
+            <div class="guide-note">
+                <p><strong>Practice workflow:</strong> export once, then loop the hard section in your music app. You do not need to rerun separation every time you practice the same song.</p>
+            </div>
+
+            <h2>Instrumental vs. karaoke vs. acapella</h2>
+            <ul>
+                <li><strong>Instrumental:</strong> the band without the lead vocal. Best for playing along and arranging.</li>
+                <li><strong>Karaoke track:</strong> the same instrumental file, used for singing.</li>
+                <li><strong>Acapella:</strong> the vocal without the band. Best for studying the singer. See the <a href="/guides/extract-acapella-iphone.html">acapella guide</a>.</li>
+            </ul>
+            <p>VSep always creates both sides of the split. You can export one file or both.</p>
+
+            <h2>Limits that matter for practice</h2>
+            <h3>Bleed</h3>
+            <p>A faint leftover vocal is common, especially on dense choruses. For learning a part it is often acceptable. If the leftover covers the exact note you need, try a cleaner source file or an official instrumental if one exists.</p>
+            <h3>Devices and time</h3>
+            <p>VSep requires iOS 16.0 or later. An A12 chip or newer is recommended. A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone. Longer songs and older devices take more time.</p>
+            <h3>Rights</h3>
+            <p>An instrumental made from a commercial song is still that song. Private practice is different from publishing, selling, or uploading the file. Only process audio you own or have permission to use.</p>
+
+            <h2>Related guides</h2>
+            <ul>
+                <li><a href="/guides/offline-vocal-remover-iphone.html">Offline vocal remover for iPhone</a> — formats, DRM limits, and cloud vs. on-device comparison.</li>
+                <li><a href="/guides/karaoke-track-maker-iphone.html">How to make a karaoke track on iPhone</a> — the singing workflow for the same instrumental.</li>
+                <li><a href="/guides/extract-acapella-iphone.html">How to extract an acapella on iPhone</a> — if you need the vocal instead.</li>
+            </ul>
+
+            <h2>FAQ</h2>
+            <p><strong>How do I make an instrumental version of a song on iPhone?</strong><br>Import a local file into VSep, run separation, and export the instrumental WAV.</p>
+            <p><strong>Is an instrumental the same as a karaoke track?</strong><br>Yes. Both are the song with the lead vocal reduced or removed.</p>
+            <p><strong>Can I do this offline?</strong><br>Yes. After install, VSep works in Airplane Mode and keeps audio on the phone.</p>
+            <p><strong>Will I get separate drum and bass tracks?</strong><br>No. The instrumental keeps the accompaniment together. VSep exports two stems only.</p>
+            <p><strong>How long does it take?</strong><br>A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone.</p>
+            <p><strong>Is VSep free to try?</strong><br>VSep is a free download on the App Store, with an optional in-app purchase for premium features.</p>
+
+            <div class="guide-cta">
+                <h3>Make an instrumental with VSep</h3>
+                <p>Remove the vocal on your iPhone and export the backing track. No uploads, no ads, no account.</p>
+                <div class="guide-cta-actions">
+                    <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">Download on App Store</a>
+                    <a href="/vsep.html" class="btn btn-secondary">Explore VSep</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artligent. <a href="/">Home</a> · <a href="/vsep.html">VSep</a> · <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/main.js?v=20261229"></script>
+</body>
+</html>

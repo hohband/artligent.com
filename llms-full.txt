@@ -23,7 +23,7 @@
 - **EN**: https://artligent.com/vsep.html
 - **ZH-CN**: https://artligent.com/vsep-cn.html
 - **App Store**: https://apps.apple.com/us/app/vsep/id6759715582
-- **Summary**: Separates vocals and instrumental music from any song in seconds using Apple's on-device CoreML framework. Ideal for creating karaoke backing tracks, extracting acapella vocals, and remixing. Works offline with complete privacy.
+- **Summary**: Separates vocals and instrumental music from a song using Apple's on-device CoreML framework. A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone. Ideal for creating karaoke backing tracks, extracting acapella vocals, and remixing. Works offline with complete privacy.
 
 ### 2. HueEcho (借色) — Reference Photo & Video Color Matching
 - **EN**: https://artligent.com/hueecho.html

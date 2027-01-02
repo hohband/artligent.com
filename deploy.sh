@@ -148,6 +148,9 @@ for p in / /index.html /beingtime.html /beingtime-cn.html \
          /llms.txt /llms-full.txt /favicon.svg /js/analytics.js \
          /7808fe6ccdefefb127cfbb41cf1fa2bd.txt \
          /guides/offline-vocal-remover-iphone.html /guides/offline-vocal-remover-iphone-cn.html \
+         /guides/karaoke-track-maker-iphone.html /guides/karaoke-track-maker-iphone-cn.html \
+         /guides/extract-acapella-iphone.html /guides/extract-acapella-iphone-cn.html \
+         /guides/make-instrumental-iphone.html /guides/make-instrumental-iphone-cn.html \
          /guides/offline-video-upscaler-mac-iphone.html /guides/offline-video-upscaler-mac-iphone-cn.html \
          /assets/og/artligent.png /assets/og/vsep.png /assets/og/hueecho.png /assets/og/framesharp.png /assets/og/beingtime.png; do
   CODE=$(curl -s -o /dev/null -w '%{http_code}' --max-time 25 "https://artligent.com${p}" || echo "000")

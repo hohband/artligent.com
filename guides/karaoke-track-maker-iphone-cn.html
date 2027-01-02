@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>如何在 iPhone 上制作卡拉 OK 伴奏（离线）| Artligent</title>
+    <meta name="description" content="在 iPhone 上不上传歌曲，制作卡拉 OK 伴奏。导入本地文件，用 VSep 在设备本地分离人声，并导出 44.1 kHz 伴奏 WAV。">
+    <link rel="canonical" href="https://artligent.com/guides/karaoke-track-maker-iphone-cn.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/guides/karaoke-track-maker-iphone.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/karaoke-track-maker-iphone-cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/karaoke-track-maker-iphone.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/og/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artligent">
+    <meta property="og:title" content="如何在 iPhone 上制作卡拉 OK 伴奏（离线）">
+    <meta property="og:description" content="在 iPhone 上不上传歌曲，制作卡拉 OK 伴奏。本地分离人声并导出伴奏 WAV。">
+    <meta property="og:url" content="https://artligent.com/guides/karaoke-track-maker-iphone-cn.html">
+    <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="如何在 iPhone 上制作卡拉 OK 伴奏（离线）">
+    <meta name="twitter:description" content="在 iPhone 上不上传歌曲，制作卡拉 OK 伴奏。">
+    <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
+    <link rel="stylesheet" href="/css/style.css?v=20270101">
+    <style>
+        .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
+        .guide-article h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.25; margin-bottom: 18px; }
+        .guide-lead { font-size: 1.08rem; color: var(--text-light); margin-bottom: 32px; }
+        .guide-article h2 { font-size: 1.4rem; margin: 38px 0 14px; }
+        .guide-article h3 { font-size: 1.12rem; margin: 26px 0 10px; }
+        .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
+        .guide-article ul, .guide-article ol { padding-left: 22px; margin-bottom: 18px; }
+        .guide-article a { text-decoration: underline; }
+        .guide-table-wrap { overflow-x: auto; margin: 20px 0 28px; }
+        .guide-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        .guide-table th, .guide-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; vertical-align: top; }
+        .guide-table th { background: var(--bg-light); color: var(--text); font-weight: 600; }
+        .guide-note { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0 28px; }
+        .guide-note p:last-child { margin-bottom: 0; }
+        .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
+        .guide-cta h3 { margin-bottom: 8px; }
+        .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+        .guide-updated { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "如何在 iPhone 上制作卡拉 OK 伴奏（离线）",
+      "description": "在 iPhone 上不上传歌曲，制作卡拉 OK 伴奏。导入本地文件，用 VSep 在设备本地分离人声，并导出伴奏 WAV。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
+      "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://artligent.com/guides/karaoke-track-maker-iphone-cn.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "能不能在 iPhone 上不上传歌曲就做卡拉 OK 伴奏？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。VSep 在 iPhone 本地分离歌曲并导出伴奏 WAV。音频留在设备上，App 安装完成后可在飞行模式下处理。" }
+        },
+        {
+          "@type": "Question",
+          "name": "用 VSep 做一首卡拉 OK 伴奏要多久？",
+          "acceptedAnswer": { "@type": "Answer", "text": "常见的 3–4 分钟歌曲，在较新的 iPhone 上大约 30–60 秒。更长的歌或较旧的设备会更久。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么伴奏里还能听到一点人声？",
+          "acceptedAnswer": { "@type": "Answer", "text": "这种残留叫 bleed。密集流行混音、重混响和叠声和声里比较常见。在家练歌通常可以接受。" }
+        },
+        {
+          "@type": "Question",
+          "name": "Apple Music 或受 DRM 保护的 iTunes 歌曲能处理吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "只能在线播放、没有本地文件的曲目，以及受 DRM 保护的旧 iTunes 购买曲目，都不能处理。请通过文件 App 导入本地 MP3、AAC 或 WAV。" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://artligent.com/index-cn.html" },
+        { "@type": "ListItem", "position": 2, "name": "VSep", "item": "https://artligent.com/vsep-cn.html" },
+        { "@type": "ListItem", "position": 3, "name": "卡拉 OK 伴奏制作指南", "item": "https://artligent.com/guides/karaoke-track-maker-iphone-cn.html" }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="/js/analytics.js?v=20261230c"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="/index-cn.html" class="logo"><div class="logo-icon">A</div><span>Artligent</span></a>
+            <ul class="nav-links">
+                <li><a href="/vsep-cn.html">VSep</a></li>
+                <li><a href="/support-cn.html">支持</a></li>
+                <li><a href="/guides/karaoke-track-maker-iphone.html">English</a></li>
+                <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">下载 VSep</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <article class="guide-article">
+            <span class="guide-kicker">指南 · 卡拉 OK</span>
+            <h1>如何在 iPhone 上制作卡拉 OK 伴奏（离线）</h1>
+            <p class="guide-updated">更新于 2027 年 1 月 2 日</p>
+            <p class="guide-lead"><strong>简要回答：</strong>在 iPhone 上做卡拉 OK 伴奏，先导入本地歌曲，分离出人声和伴奏，再导出伴奏轨。<a href="/vsep-cn.html">VSep</a> 在设备本地完成这一步。常见 3–4 分钟歌曲大约需要 30–60 秒，文件不会上传。</p>
+
+            <p>卡拉 OK 网站和现成伴奏只覆盖热门歌。冷门曲、排练录音，或从来没有官方伴奏的歌，只能自己做。在 iPhone 上，就是从你已经有的文件里去掉主唱。</p>
+            <p>这篇指南专门讲卡拉 OK 流程：哪些文件能用、怎样导出能练歌的伴奏、残留人声是什么，以及两轨分离什么时候够用。</p>
+
+            <h2>卡拉 OK 伴奏到底是什么</h2>
+            <p>卡拉 OK 伴奏就是把主唱减弱或去掉后的歌曲，方便你跟着唱。它和制作人说的 backing track 是同一种文件。VSep 也会导出纯人声，但练歌时你主要需要伴奏 WAV。</p>
+            <p>VSep 是两轨分离工具。它不会生成歌词视频、不会改调，也不会单独导出鼓和贝斯。如果只是练唱，两轨就够用。</p>
+
+            <h2>现成曲库、云端工具，和在手机上自己做</h2>
+            <div class="guide-table-wrap">
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>需求</th>
+                            <th>卡拉 OK 曲库或云端网站</th>
+                            <th>iPhone 上的 VSep</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>歌曲覆盖</td>
+                            <td>只有别人已经做好的曲目</td>
+                            <td>任何能导入的本地 MP3、AAC 或 WAV</td>
+                        </tr>
+                        <tr>
+                            <td>是否上传</td>
+                            <td>云端去人声通常要求上传歌曲</td>
+                            <td>不上传，处理留在手机上</td>
+                        </tr>
+                        <tr>
+                            <td>离线使用</td>
+                            <td>通常需要网络</td>
+                            <td>安装完成后可在飞行模式下使用</td>
+                        </tr>
+                        <tr>
+                            <td>私人录音</td>
+                            <td>不适合 Demo 和语音备忘录</td>
+                            <td>文件不会离开设备</td>
+                        </tr>
+                        <tr>
+                            <td>导出结果</td>
+                            <td>常常是在线视频或受限文件</td>
+                            <td>可保存的 44.1 kHz 立体声 WAV</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>如何在 iPhone 上制作卡拉 OK 伴奏</h2>
+            <ol>
+                <li><strong>准备本地文件。</strong>使用已存在手机上的歌曲：已下载的音乐库曲目、文件 App，或其他应用分享过来的音频。只能在线播放的曲目无法分离。</li>
+                <li><strong>导入 VSep。</strong>如果系统询问，请允许访问音乐库。如果某首库内歌曲失败，先导出或下载本地副本，再通过文件 App 导入。</li>
+                <li><strong>开始分离。</strong>VSep 在设备上生成纯人声和伴奏两轨。请留出一些存储空间；较长文件建议预留约 2 GB。</li>
+                <li><strong>导出伴奏。</strong>把伴奏保存为 44.1 kHz 立体声 WAV，这就是卡拉 OK 伴奏。也可以分享到文件、GarageBand 或卡拉 OK 播放器。</li>
+                <li><strong>先听一遍再唱。</strong>重点听副歌和安静的前奏。如果还能听到一点人声，那是残留，不是导出失败。</li>
+            </ol>
+            <div class="guide-note">
+                <p><strong>练歌建议：</strong>保留原曲。如果第一次伴奏不够干净，之后可以用更好的源文件再跑一次。导出只会生成新文件，不会覆盖原曲。</p>
+            </div>
+
+            <h2>格式、设备和无法处理的歌曲</h2>
+            <h3>支持的音频</h3>
+            <p>VSep 支持 MP3、AAC 和 WAV。导出为 44.1 kHz 立体声 WAV，大多数卡拉 OK 和音乐 App 都能播放。</p>
+            <h3>无法处理的歌曲</h3>
+            <p>受 DRM 保护的旧 iTunes 购买曲目无法处理。没有存成本地文件的 Apple Music 或其他流媒体曲目也不能分离。请先准备本地副本，并且只处理你拥有或已获授权的音频。</p>
+            <h3>设备</h3>
+            <p>VSep 需要 iOS 16.0 或更高版本，支持 iPhone 和 iPad。处理更顺畅的话，建议使用 A12 或更新芯片。常见 3–4 分钟歌曲在较新的 iPhone 上大约需要 30–60 秒。</p>
+
+            <h2>怎样得到更适合练唱的伴奏</h2>
+            <ul>
+                <li><strong>优先选择主唱清楚的歌。</strong>干净、靠前的人声，比气声、重混响或电音人声更容易分开。</li>
+                <li><strong>尽量用质量更好的源文件。</strong>干净的 WAV 或高码率 AAC，通常比严重压缩的下载效果更好。</li>
+                <li><strong>密集混音里有残留很常见。</strong>叠声副歌常常会留下一点人声。在家练歌通常够用。</li>
+                <li><strong>检查结果时戴耳机。</strong>手机扬声器会掩盖残留人声，让分离听起来比实际更干净。</li>
+            </ul>
+
+            <h2>在家练歌、翻唱和版权</h2>
+            <p>自己私下练歌，和公开发布翻唱、出售伴奏、上传分离文件，不是同一件事。分离不会给你新的商业歌曲权利。如果不确定，请把伴奏留作私人使用。</p>
+            <p>VSep 不上传音频，也不需要账号。排练录音或不想放到云端的 Demo，更适合在手机本地处理。更多说明见 <a href="/privacy-cn.html">隐私政策</a>，导入问题见 <a href="/support-cn.html">帮助中心</a>。</p>
+
+            <h2>相关指南</h2>
+            <ul>
+                <li><a href="/guides/offline-vocal-remover-iphone-cn.html">iPhone 离线人声分离</a> — 本地工具与云端工具的完整对比。</li>
+                <li><a href="/guides/make-instrumental-iphone-cn.html">如何在 iPhone 上制作伴奏版</a> — 同一条伴奏，面向练琴和编曲。</li>
+                <li><a href="/guides/extract-acapella-iphone-cn.html">如何在 iPhone 上提取纯人声</a> — 如果你要的是人声而不是伴奏。</li>
+            </ul>
+
+            <h2>常见问题</h2>
+            <p><strong>能不能在 iPhone 上不上传歌曲就做卡拉 OK 伴奏？</strong><br>可以。把本地文件导入 VSep，完成分离后导出伴奏 WAV。音频留在设备上。</p>
+            <p><strong>要多久？</strong><br>常见的 3–4 分钟歌曲，在较新的 iPhone 上大约 30–60 秒。更长的歌或较旧的设备会更久。</p>
+            <p><strong>为什么还能听到一点人声？</strong><br>残留人声叫 bleed。密集混音、重混响和叠声和声里比较常见。</p>
+            <p><strong>Apple Music 歌曲能用吗？</strong><br>只有已存为本地文件、且不受 DRM 保护时才可以。只能在线播放的曲目和受保护的旧 iTunes 购买曲目不能处理。</p>
+            <p><strong>VSep 会改调或加歌词吗？</strong><br>不会。它只导出人声和伴奏音频。</p>
+            <p><strong>VSep 如何收费？</strong><br>App Store 可免费下载，高级功能通过可选的应用内购买解锁。</p>
+
+            <div class="guide-cta">
+                <h3>用 VSep 制作卡拉 OK 伴奏</h3>
+                <p>在 iPhone 本地分离歌曲并导出伴奏。不上传、无广告、无需登录。</p>
+                <div class="guide-cta-actions">
+                    <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">前往 App Store 下载</a>
+                    <a href="/vsep-cn.html" class="btn btn-secondary">了解 VSep 详情</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artligent. <a href="/index-cn.html">首页</a> · <a href="/vsep-cn.html">VSep</a> · <a href="/support-cn.html">支持</a> · <a href="/privacy-cn.html">隐私政策</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/main.js?v=20261229"></script>
+</body>
+</html>

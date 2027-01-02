@@ -15,7 +15,10 @@ Contact: hohband003@163.com
 
 ## Guides & Comparisons
 
-- [Best Offline AI Vocal Remover for iPhone (EN)](https://artligent.com/guides/offline-vocal-remover-iphone.html) | [iPhone 离线人声分离指南 (中文)](https://artligent.com/guides/offline-vocal-remover-iphone-cn.html)
+- [Best Offline AI Vocal Remover for iPhone (EN)](https://artligent.com/guides/offline-vocal-remover-iphone.html) | [iPhone 离线人声分离指南 (中文)](https://artligent.com/guides/offline-vocal-remover-iphone-cn.html) — How to remove vocals on iPhone without uploading audio. VSep is a two-stem on-device splitter: vocals WAV + instrumental WAV. Supports MP3/AAC/WAV, iOS 16+, works in Airplane Mode. A typical 3–4 minute song takes about 30–60 seconds.
+- [How to Make a Karaoke Track on iPhone (EN)](https://artligent.com/guides/karaoke-track-maker-iphone.html) | [iPhone 卡拉 OK 伴奏制作指南 (中文)](https://artligent.com/guides/karaoke-track-maker-iphone-cn.html) — Make a karaoke backing track from a local song without uploading audio.
+- [How to Extract an Acapella on iPhone (EN)](https://artligent.com/guides/extract-acapella-iphone.html) | [iPhone 提取纯人声指南 (中文)](https://artligent.com/guides/extract-acapella-iphone-cn.html) — Isolate vocals on-device and export a WAV acapella.
+- [How to Make an Instrumental on iPhone (EN)](https://artligent.com/guides/make-instrumental-iphone.html) | [iPhone 制作伴奏版指南 (中文)](https://artligent.com/guides/make-instrumental-iphone-cn.html) — Remove the lead vocal and export an instrumental WAV for practice or arranging.
 - [Offline 4× Photo & Video Upscaler for Mac & iPhone (EN)](https://artligent.com/guides/offline-video-upscaler-mac-iphone.html) | [Mac 与 iPhone 离线视频超分指南 (中文)](https://artligent.com/guides/offline-video-upscaler-mac-iphone-cn.html)
 
 ## Support & Documentation

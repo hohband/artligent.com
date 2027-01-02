@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>如何在 iPhone 上从歌曲中提取纯人声 | Artligent</title>
+    <meta name="description" content="在 iPhone 上不上传歌曲，提取纯人声。用 VSep 在设备本地分离人声，并导出 44.1 kHz WAV，方便练歌、听词或做 remix。">
+    <link rel="canonical" href="https://artligent.com/guides/extract-acapella-iphone-cn.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/guides/extract-acapella-iphone.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/extract-acapella-iphone-cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/extract-acapella-iphone.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/og/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artligent">
+    <meta property="og:title" content="如何在 iPhone 上从歌曲中提取纯人声">
+    <meta property="og:description" content="在 iPhone 上不上传歌曲，本地提取纯人声并导出 WAV。">
+    <meta property="og:url" content="https://artligent.com/guides/extract-acapella-iphone-cn.html">
+    <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="如何在 iPhone 上从歌曲中提取纯人声">
+    <meta name="twitter:description" content="在 iPhone 上不上传歌曲，本地提取纯人声。">
+    <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
+    <link rel="stylesheet" href="/css/style.css?v=20270101">
+    <style>
+        .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
+        .guide-article h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.25; margin-bottom: 18px; }
+        .guide-lead { font-size: 1.08rem; color: var(--text-light); margin-bottom: 32px; }
+        .guide-article h2 { font-size: 1.4rem; margin: 38px 0 14px; }
+        .guide-article h3 { font-size: 1.12rem; margin: 26px 0 10px; }
+        .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
+        .guide-article ul, .guide-article ol { padding-left: 22px; margin-bottom: 18px; }
+        .guide-article a { text-decoration: underline; }
+        .guide-note { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0 28px; }
+        .guide-note p:last-child { margin-bottom: 0; }
+        .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
+        .guide-cta h3 { margin-bottom: 8px; }
+        .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+        .guide-updated { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "如何在 iPhone 上从歌曲中提取纯人声",
+      "description": "在 iPhone 上不上传歌曲，提取纯人声。用 VSep 在设备本地分离人声，并导出 44.1 kHz WAV。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
+      "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://artligent.com/guides/extract-acapella-iphone-cn.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "能不能在 iPhone 上不上传歌曲就提取纯人声？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。VSep 在 iPhone 本地分离出人声轨，并导出立体声 WAV。音频留在设备上。" }
+        },
+        {
+          "@type": "Question",
+          "name": "提取出来的纯人声会完全干净吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不一定。重混响、叠声和声，以及和人声频段接近的乐器，都可能在人声轨里留下一些伴奏残留。" }
+        },
+        {
+          "@type": "Question",
+          "name": "VSep 只会提取主唱吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "VSep 是两轨分离工具，导出人声轨和伴奏轨。和声通常会留在人声轨里，而不会单独消失。" }
+        },
+        {
+          "@type": "Question",
+          "name": "提取纯人声要多久？",
+          "acceptedAnswer": { "@type": "Answer", "text": "常见的 3–4 分钟歌曲，在较新的 iPhone 上大约 30–60 秒。" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://artligent.com/index-cn.html" },
+        { "@type": "ListItem", "position": 2, "name": "VSep", "item": "https://artligent.com/vsep-cn.html" },
+        { "@type": "ListItem", "position": 3, "name": "提取纯人声指南", "item": "https://artligent.com/guides/extract-acapella-iphone-cn.html" }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="/js/analytics.js?v=20261230c"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="/index-cn.html" class="logo"><div class="logo-icon">A</div><span>Artligent</span></a>
+            <ul class="nav-links">
+                <li><a href="/vsep-cn.html">VSep</a></li>
+                <li><a href="/support-cn.html">支持</a></li>
+                <li><a href="/guides/extract-acapella-iphone.html">English</a></li>
+                <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">下载 VSep</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <article class="guide-article">
+            <span class="guide-kicker">指南 · 纯人声</span>
+            <h1>如何在 iPhone 上从歌曲中提取纯人声</h1>
+            <p class="guide-updated">更新于 2027 年 1 月 2 日</p>
+            <p class="guide-lead"><strong>简要回答：</strong>在 iPhone 上提取纯人声，先导入本地歌曲，完成本地分离，再导出人声轨。<a href="/vsep-cn.html">VSep</a> 不上传文件。常见 3–4 分钟歌曲大约需要 30–60 秒。</p>
+
+            <p>纯人声就是去掉乐器后的演唱。歌手用它听咬字和音准，制作人用它做 remix 草稿，听写歌词的人用它听清被伴奏盖住的词。官方纯人声很少，所以多数时候只能自己分离。</p>
+            <p>这篇指南讲的是以人声为主的流程：两轨分离实际能得到什么、怎样在 iPhone 上导出，以及为什么有的纯人声里还会留一点乐队声音。</p>
+
+            <h2>分离人声后你会得到什么</h2>
+            <p>VSep 会估计混音里哪些部分属于人声，哪些属于其他声音。人声导出就是纯人声，另一条是伴奏。它不会分别导出主唱与和声，也不会单独给出鼓或贝斯。</p>
+            <p>和声通常会留在人声轨里。如果你想保留完整演唱，这很有用。如果你只想留下主唱、去掉合唱，两轨分离做不到。</p>
+
+            <h2>什么时候手机提取的纯人声够用</h2>
+            <ul>
+                <li><strong>学旋律：</strong>去掉乐队后，更容易听清音高。</li>
+                <li><strong>核对歌词：</strong>伴奏变轻后，词更容易听清。</li>
+                <li><strong>私人 remix 草稿：</strong>把人声放进同一部手机上的 GarageBand 或其他编辑器。</li>
+                <li><strong>排练录音：</strong>分离语音备忘录或 Demo，而不上传到网站。</li>
+            </ul>
+            <p>如果你需要可发行的纯人声、单独的和声轨，或四轨以上分轨，请找录音室分轨或多轨桌面工具。手机分离是实用提取，不能替代原始分轨。</p>
+
+            <h2>如何在 iPhone 上提取纯人声</h2>
+            <ol>
+                <li><strong>从本地文件开始。</strong>从音乐库、文件 App 或分享菜单导入 MP3、AAC 或 WAV。只能在线播放的曲目，以及受 DRM 保护的 iTunes 购买曲目，都不能处理。</li>
+                <li><strong>在 VSep 里分离。</strong>App 在设备上运行 CoreML 模型。安装完成后可离线处理。常见 3–4 分钟歌曲在较新的 iPhone 上大约需要 30–60 秒。</li>
+                <li><strong>导出人声轨。</strong>保存 44.1 kHz 立体声的纯人声 WAV。这个文件就是纯人声。</li>
+                <li><strong>戴耳机听。</strong>重点听主歌、换气和最后一遍副歌。歌手停下来时，最容易听出伴奏残留。</li>
+            </ol>
+            <div class="guide-note">
+                <p><strong>两条都留着：</strong>即使你只要纯人声，也建议把伴奏一起导出。前后对比两条文件，是判断分离是否够用的最快办法。</p>
+            </div>
+
+            <h2>为什么有的纯人声还是像混音</h2>
+            <p>当人声和吉他、合成器或镲片处在相近频段时，分离更难。重混响也难，因为人声尾巴既像房间，也像乐队。叠声和声可能糊成一团，而不是一条干净的主唱线。</p>
+            <p>更好的源文件会有帮助。优先使用本地高质量文件，而不是压缩很重的下载。如果第一次结果不够干净、不能公开使用，就先留作私人学习，或去找官方分轨。</p>
+
+            <h2>设备、隐私和权利</h2>
+            <p>VSep 需要 iOS 16.0 或更高版本，建议使用 A12 或更新芯片。请为导出的 WAV 留出空间；较长歌曲建议预留约 2 GB。</p>
+            <p>App 不上传音频，也不需要账号。未发布 Demo 更适合在手机上提取纯人声。版权仍然有效：分离出商业歌曲的人声，并不意味着可以公开发布或出售。详见 <a href="/privacy-cn.html">隐私政策</a> 和 <a href="/support-cn.html">帮助中心</a>。</p>
+
+            <h2>相关指南</h2>
+            <ul>
+                <li><a href="/guides/offline-vocal-remover-iphone-cn.html">iPhone 离线人声分离</a> — 格式、限制，以及云端与本地对比。</li>
+                <li><a href="/guides/karaoke-track-maker-iphone-cn.html">如何在 iPhone 上制作卡拉 OK 伴奏</a> — 如果你要的是伴奏而不是人声。</li>
+                <li><a href="/guides/make-instrumental-iphone-cn.html">如何在 iPhone 上制作伴奏版</a> — 同一次分离的另一半。</li>
+            </ul>
+
+            <h2>常见问题</h2>
+            <p><strong>能不能在 iPhone 上不上传歌曲就提取纯人声？</strong><br>可以。VSep 在设备本地分离人声并导出 WAV。文件不会上传。</p>
+            <p><strong>纯人声会完全干净吗？</strong><br>不一定。混响、和声和密集混音都可能留下一些伴奏残留。</p>
+            <p><strong>VSep 只保留主唱吗？</strong><br>不是。它导出一条人声轨和一条伴奏轨。和声通常会留在人声轨里。</p>
+            <p><strong>要多久？</strong><br>常见的 3–4 分钟歌曲，在较新的 iPhone 上大约 30–60 秒。</p>
+            <p><strong>提取出的纯人声可以公开发布吗？</strong><br>只有在你本来就拥有原录音权利时才可以。分离本身不会带来新的授权。</p>
+            <p><strong>VSep 如何收费？</strong><br>App Store 可免费下载，高级功能通过可选的应用内购买解锁。</p>
+
+            <div class="guide-cta">
+                <h3>用 VSep 提取纯人声</h3>
+                <p>在 iPhone 本地分离人声并导出 WAV。不上传、无广告、无需登录。</p>
+                <div class="guide-cta-actions">
+                    <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">前往 App Store 下载</a>
+                    <a href="/vsep-cn.html" class="btn btn-secondary">了解 VSep 详情</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artligent. <a href="/index-cn.html">首页</a> · <a href="/vsep-cn.html">VSep</a> · <a href="/support-cn.html">支持</a> · <a href="/privacy-cn.html">隐私政策</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/main.js?v=20261229"></script>
+</body>
+</html>

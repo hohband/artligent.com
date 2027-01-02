@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Extract an Acapella from a Song on iPhone | Artligent</title>
+    <meta name="description" content="Extract an acapella on iPhone without uploading the song. Isolate vocals on-device with VSep and export a 44.1 kHz WAV for practice, transcription, or remixing.">
+    <link rel="canonical" href="https://artligent.com/guides/extract-acapella-iphone.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/guides/extract-acapella-iphone.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/extract-acapella-iphone-cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/extract-acapella-iphone.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/og/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artligent">
+    <meta property="og:title" content="How to Extract an Acapella from a Song on iPhone">
+    <meta property="og:description" content="Isolate vocals on iPhone without uploading the song. Export an acapella WAV with on-device VSep.">
+    <meta property="og:url" content="https://artligent.com/guides/extract-acapella-iphone.html">
+    <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Extract an Acapella from a Song on iPhone">
+    <meta name="twitter:description" content="Isolate vocals on iPhone without uploading the song.">
+    <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
+    <link rel="stylesheet" href="/css/style.css?v=20270101">
+    <style>
+        .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
+        .guide-article h1 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.18; margin-bottom: 18px; }
+        .guide-lead { font-size: 1.125rem; color: var(--text-light); margin-bottom: 32px; }
+        .guide-article h2 { font-size: 1.5rem; margin: 40px 0 14px; }
+        .guide-article h3 { font-size: 1.15rem; margin: 28px 0 10px; }
+        .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
+        .guide-article ul, .guide-article ol { padding-left: 22px; margin-bottom: 18px; }
+        .guide-article a { text-decoration: underline; }
+        .guide-note { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0 28px; }
+        .guide-note p:last-child { margin-bottom: 0; }
+        .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
+        .guide-cta h3 { margin-bottom: 8px; }
+        .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+        .guide-updated { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Extract an Acapella from a Song on iPhone",
+      "description": "Extract an acapella on iPhone without uploading the song. Isolate vocals on-device with VSep and export a 44.1 kHz WAV.",
+      "inLanguage": "en",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
+      "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://artligent.com/guides/extract-acapella-iphone.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I extract an acapella on iPhone without uploading the song?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. VSep isolates the vocal track on the iPhone and exports it as a stereo WAV. Audio stays on the device." }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the acapella be completely clean?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not always. Heavy reverb, stacked harmonies, and instruments that share the vocal range can leave some bleed in the isolated vocal." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does VSep extract only the lead vocal?",
+          "acceptedAnswer": { "@type": "Answer", "text": "VSep is a two-stem splitter. It exports a vocals track and an instrumental track. Backing vocals often stay with the vocals stem rather than disappearing." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does acapella extraction take?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://artligent.com/" },
+        { "@type": "ListItem", "position": 2, "name": "VSep", "item": "https://artligent.com/vsep.html" },
+        { "@type": "ListItem", "position": 3, "name": "Extract Acapella Guide", "item": "https://artligent.com/guides/extract-acapella-iphone.html" }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="/js/analytics.js?v=20261230c"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="/" class="logo"><div class="logo-icon">A</div><span>Artligent</span></a>
+            <ul class="nav-links">
+                <li><a href="/vsep.html">VSep</a></li>
+                <li><a href="/support.html">Support</a></li>
+                <li><a href="/guides/extract-acapella-iphone-cn.html">中文</a></li>
+                <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">Download VSep</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <article class="guide-article">
+            <span class="guide-kicker">GUIDE · ACAPELLA</span>
+            <h1>How to Extract an Acapella from a Song on iPhone</h1>
+            <p class="guide-updated">Updated January 2, 2027</p>
+            <p class="guide-lead"><strong>Short answer:</strong> To extract an acapella on iPhone, import a local song, run on-device separation, and export the vocals track. <a href="/vsep.html">VSep</a> isolates vocals without uploading the file. A typical 3–4 minute song takes about 30–60 seconds.</p>
+
+            <p>An acapella is the vocal performance with the instruments removed. Singers use it to study phrasing. Producers use it as a starting point for a remix or a practice edit. Transcribers use it to hear words that are buried in the mix. Official acapellas are rare, so most people have to isolate the vocal themselves.</p>
+            <p>This guide is about that vocal-first workflow: what you actually get from a two-stem split, how to export it on iPhone, and why some acapellas still carry a little of the band.</p>
+
+            <h2>What you get when you isolate vocals</h2>
+            <p>VSep estimates which parts of the mix belong to the voice and which parts belong to everything else. The vocals export is the acapella. The other file is the instrumental. You do not get separate lead and backing vocal files, and you do not get drums or bass on their own.</p>
+            <p>Backing vocals often stay in the vocals stem. That is useful if you want the full sung performance. It is less useful if you hoped to keep only the lead singer and drop the choir.</p>
+
+            <h2>When an iPhone acapella is enough</h2>
+            <ul>
+                <li><strong>Learning a melody:</strong> hear the vocal without the band covering the pitch.</li>
+                <li><strong>Checking lyrics:</strong> a quieter instrumental bed makes words easier to catch.</li>
+                <li><strong>Private remix sketches:</strong> drop the vocal into GarageBand or another editor on the same phone.</li>
+                <li><strong>Rehearsal recordings:</strong> isolate a voice memo or demo without uploading it to a website.</li>
+            </ul>
+            <p>Look for a studio stem or a multi-stem desktop tool if you need a release-ready acapella, isolated harmonies, or four or more stems. Phone separation is a practical extract, not a replacement for the original multitrack.</p>
+
+            <h2>How to extract an acapella on iPhone</h2>
+            <ol>
+                <li><strong>Start from a local file.</strong> Import MP3, AAC, or WAV from Music, Files, or the Share Sheet. Streaming-only tracks and DRM-protected iTunes purchases cannot be processed.</li>
+                <li><strong>Separate in VSep.</strong> The app runs the CoreML model on the device. Processing works offline after install. A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone.</li>
+                <li><strong>Export the vocals track.</strong> Save the vocals-only WAV at 44.1 kHz stereo. That file is the acapella.</li>
+                <li><strong>Listen on headphones.</strong> Check verses, breaths, and the last chorus. Instrument bleed is easiest to hear when the singer stops.</li>
+            </ol>
+            <div class="guide-note">
+                <p><strong>Keep both exports:</strong> even if you only want the acapella, save the instrumental too. Hearing the two files back to back is the fastest way to judge whether the split is good enough for your use.</p>
+            </div>
+
+            <h2>Why some acapellas still sound mixed</h2>
+            <p>Vocal isolation is harder when the singer sits in the same frequency range as guitars, synths, or cymbals. Heavy reverb is also difficult, because the tail of the voice looks like part of the room and part of the band. Stacked harmonies can smear into one vocal texture instead of a single clean line.</p>
+            <p>A cleaner source helps. Prefer a local high-quality file over a crushed download. If the first result is too dirty for a public remix, keep it for private study or look for an official stem.</p>
+
+            <h2>Devices, privacy, and rights</h2>
+            <p>VSep requires iOS 16.0 or later. An A12 chip or newer is recommended. Leave free storage for the exported WAVs; about 2 GB is a safe margin for longer songs.</p>
+            <p>The app does not upload audio or require an account. That is the main reason to extract an acapella on the phone when the file is an unreleased demo. Copyright still applies: isolating a commercial vocal does not make it free to publish or sell. See the <a href="/privacy.html">privacy policy</a> and <a href="/support.html">help center</a> for details.</p>
+
+            <h2>Related guides</h2>
+            <ul>
+                <li><a href="/guides/offline-vocal-remover-iphone.html">Offline vocal remover for iPhone</a> — formats, limits, and cloud vs. on-device comparison.</li>
+                <li><a href="/guides/karaoke-track-maker-iphone.html">How to make a karaoke track on iPhone</a> — if you need the backing track instead of the vocal.</li>
+                <li><a href="/guides/make-instrumental-iphone.html">How to make an instrumental version on iPhone</a> — the other half of the same split.</li>
+            </ul>
+
+            <h2>FAQ</h2>
+            <p><strong>Can I extract an acapella on iPhone without uploading the song?</strong><br>Yes. VSep isolates the vocal on the device and exports a WAV. The file is not uploaded.</p>
+            <p><strong>Will the acapella be completely clean?</strong><br>Not always. Reverb, harmonies, and dense mixes can leave some instrumental bleed.</p>
+            <p><strong>Does VSep keep only the lead vocal?</strong><br>No. It exports one vocals stem and one instrumental stem. Backing vocals often stay with the vocals.</p>
+            <p><strong>How long does it take?</strong><br>A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone.</p>
+            <p><strong>Can I publish the extracted acapella?</strong><br>Only if you already have the rights to the original recording. Isolation does not grant a new license.</p>
+            <p><strong>Is VSep free to try?</strong><br>VSep is a free download on the App Store, with an optional in-app purchase for premium features.</p>
+
+            <div class="guide-cta">
+                <h3>Extract an acapella with VSep</h3>
+                <p>Isolate vocals on your iPhone and export the WAV. No uploads, no ads, no account.</p>
+                <div class="guide-cta-actions">
+                    <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">Download on App Store</a>
+                    <a href="/vsep.html" class="btn btn-secondary">Explore VSep</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artligent. <a href="/">Home</a> · <a href="/vsep.html">VSep</a> · <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/main.js?v=20261229"></script>
+</body>
+</html>

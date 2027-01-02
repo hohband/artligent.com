@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>如何在 iPhone 上制作歌曲的伴奏版 | Artligent</title>
+    <meta name="description" content="在 iPhone 上不上传音频，制作歌曲的伴奏版。用 VSep 在设备本地去掉人声，并导出 44.1 kHz 伴奏 WAV。">
+    <link rel="canonical" href="https://artligent.com/guides/make-instrumental-iphone-cn.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/guides/make-instrumental-iphone.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/make-instrumental-iphone-cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/make-instrumental-iphone.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/og/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artligent">
+    <meta property="og:title" content="如何在 iPhone 上制作歌曲的伴奏版">
+    <meta property="og:description" content="在 iPhone 上去掉人声并导出伴奏 WAV。本地处理，无需上传。">
+    <meta property="og:url" content="https://artligent.com/guides/make-instrumental-iphone-cn.html">
+    <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="如何在 iPhone 上制作歌曲的伴奏版">
+    <meta name="twitter:description" content="在 iPhone 上去掉人声并导出伴奏 WAV。">
+    <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
+    <link rel="stylesheet" href="/css/style.css?v=20270101">
+    <style>
+        .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
+        .guide-article h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.25; margin-bottom: 18px; }
+        .guide-lead { font-size: 1.08rem; color: var(--text-light); margin-bottom: 32px; }
+        .guide-article h2 { font-size: 1.4rem; margin: 38px 0 14px; }
+        .guide-article h3 { font-size: 1.12rem; margin: 26px 0 10px; }
+        .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
+        .guide-article ul, .guide-article ol { padding-left: 22px; margin-bottom: 18px; }
+        .guide-article a { text-decoration: underline; }
+        .guide-note { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0 28px; }
+        .guide-note p:last-child { margin-bottom: 0; }
+        .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
+        .guide-cta h3 { margin-bottom: 8px; }
+        .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+        .guide-updated { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "如何在 iPhone 上制作歌曲的伴奏版",
+      "description": "在 iPhone 上不上传音频，制作歌曲的伴奏版。用 VSep 在设备本地去掉人声，并导出伴奏 WAV。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
+      "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://artligent.com/guides/make-instrumental-iphone-cn.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "如何在 iPhone 上制作歌曲的伴奏版？",
+          "acceptedAnswer": { "@type": "Answer", "text": "把本地 MP3、AAC 或 WAV 导入 VSep，完成本地分离，再把伴奏轨导出为 44.1 kHz 立体声 WAV。" }
+        },
+        {
+          "@type": "Question",
+          "name": "伴奏版和卡拉 OK 伴奏是一回事吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "是的。两者都是减弱或去掉主唱后的歌曲。VSep 把这个文件导出为伴奏 WAV。" }
+        },
+        {
+          "@type": "Question",
+          "name": "可以离线制作伴奏版吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。VSep 安装完成后，分离可在飞行模式下进行，音频留在 iPhone 上。" }
+        },
+        {
+          "@type": "Question",
+          "name": "伴奏版里鼓和贝斯是在一起的吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "是的。VSep 是两轨分离工具。伴奏包含所有未被判断为人声的声音，不会把鼓、贝斯或吉他单独导出。" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://artligent.com/index-cn.html" },
+        { "@type": "ListItem", "position": 2, "name": "VSep", "item": "https://artligent.com/vsep-cn.html" },
+        { "@type": "ListItem", "position": 3, "name": "制作伴奏版指南", "item": "https://artligent.com/guides/make-instrumental-iphone-cn.html" }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="/js/analytics.js?v=20261230c"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="/index-cn.html" class="logo"><div class="logo-icon">A</div><span>Artligent</span></a>
+            <ul class="nav-links">
+                <li><a href="/vsep-cn.html">VSep</a></li>
+                <li><a href="/support-cn.html">支持</a></li>
+                <li><a href="/guides/make-instrumental-iphone.html">English</a></li>
+                <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">下载 VSep</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <article class="guide-article">
+            <span class="guide-kicker">指南 · 伴奏版</span>
+            <h1>如何在 iPhone 上制作歌曲的伴奏版</h1>
+            <p class="guide-updated">更新于 2027 年 1 月 2 日</p>
+            <p class="guide-lead"><strong>简要回答：</strong>在 iPhone 上制作伴奏版，先导入本地歌曲，分离出人声，再导出伴奏 WAV。<a href="/vsep-cn.html">VSep</a> 在设备本地完成。常见 3–4 分钟歌曲大约需要 30–60 秒。</p>
+
+            <p>乐手搜索伴奏版，通常是为了练某个声部、编一版翻唱，或在没有主唱的情况下听清乐队。官方伴奏版并不常见，网上很多“伴奏”也不正式或音质一般。如果你已经有这首歌的本地文件，就可以在手机上做出能用的伴奏。</p>
+            <p>这篇指南面向练琴、练贝斯或编曲。如果你主要是想跟着唱，同一条导出文件的练唱流程见 <a href="/guides/karaoke-track-maker-iphone-cn.html">卡拉 OK 伴奏指南</a>。</p>
+
+            <h2>伴奏版里有什么</h2>
+            <p>两轨分离之后，伴奏就是模型没有判断为人声的其余部分。鼓、贝斯、吉他、键盘和其他伴奏会留在同一个文件里。这足够用来循环副歌、在别的 App 里放慢乐句，或跟着弹。它不是多轨工程。</p>
+            <p>如果你需要把鼓和贝斯分成单独文件，VSep 不适合。请使用四轨或六轨分离工具。如果你只需要去掉主唱后的乐队，两轨伴奏是更短的路径。</p>
+
+            <h2>如何在 iPhone 上制作伴奏版</h2>
+            <ol>
+                <li><strong>使用本地歌曲文件。</strong>从音乐库、文件 App 或分享菜单导入 MP3、AAC 或 WAV。只能在线播放的曲目，以及受 DRM 保护的 iTunes 购买曲目，都不能处理。</li>
+                <li><strong>在 VSep 里分离。</strong>处理通过 CoreML 在设备上运行，安装完成后可离线使用。请为导出文件留出存储空间。</li>
+                <li><strong>导出伴奏。</strong>保存 44.1 kHz 立体声 WAV。可在文件、GarageBand，或能循环某一段的播放器里打开。</li>
+                <li><strong>检查你要听的声部。</strong>如果练贝斯，听低频。如果练吉他，看残留人声会不会盖住你要扒的句子。</li>
+            </ol>
+            <div class="guide-note">
+                <p><strong>练琴流程：</strong>导出一次后，在音乐 App 里循环难点段落。同一首歌不必每次练习都重新分离。</p>
+            </div>
+
+            <h2>伴奏版、卡拉 OK 和纯人声</h2>
+            <ul>
+                <li><strong>伴奏版：</strong>去掉主唱后的乐队。适合跟着弹和编曲。</li>
+                <li><strong>卡拉 OK 伴奏：</strong>同一条伴奏文件，用来唱歌。</li>
+                <li><strong>纯人声：</strong>去掉乐队后的演唱。适合研究歌手。见 <a href="/guides/extract-acapella-iphone-cn.html">纯人声指南</a>。</li>
+            </ul>
+            <p>VSep 每次都会生成分离的两边。你可以只导出一条，也可以两条都导出。</p>
+
+            <h2>练琴时需要知道的限制</h2>
+            <h3>残留</h3>
+            <p>淡淡的残留人声很常见，尤其是密集副歌。练某个声部时通常可以接受。如果残留正好盖住你要听的音，可以换更干净的源文件，或寻找官方伴奏版。</p>
+            <h3>设备和时间</h3>
+            <p>VSep 需要 iOS 16.0 或更高版本，建议使用 A12 或更新芯片。常见 3–4 分钟歌曲在较新的 iPhone 上大约需要 30–60 秒。更长的歌或较旧的设备会更久。</p>
+            <h3>权利</h3>
+            <p>用商业歌曲做出的伴奏版，仍然是那首歌。私下练习，和公开发布、出售或上传文件，不是同一件事。请只处理你拥有或已获授权的音频。</p>
+
+            <h2>相关指南</h2>
+            <ul>
+                <li><a href="/guides/offline-vocal-remover-iphone-cn.html">iPhone 离线人声分离</a> — 格式、DRM 限制，以及云端与本地对比。</li>
+                <li><a href="/guides/karaoke-track-maker-iphone-cn.html">如何在 iPhone 上制作卡拉 OK 伴奏</a> — 同一条伴奏的练唱流程。</li>
+                <li><a href="/guides/extract-acapella-iphone-cn.html">如何在 iPhone 上提取纯人声</a> — 如果你要的是人声。</li>
+            </ul>
+
+            <h2>常见问题</h2>
+            <p><strong>如何在 iPhone 上制作歌曲的伴奏版？</strong><br>把本地文件导入 VSep，完成分离后导出伴奏 WAV。</p>
+            <p><strong>伴奏版和卡拉 OK 伴奏是一回事吗？</strong><br>是的。两者都是减弱或去掉主唱后的歌曲。</p>
+            <p><strong>可以离线完成吗？</strong><br>可以。安装完成后，VSep 可在飞行模式下使用，音频留在手机上。</p>
+            <p><strong>能得到单独的鼓和贝斯轨吗？</strong><br>不能。伴奏会把伴奏声部留在一起。VSep 只导出两轨。</p>
+            <p><strong>要多久？</strong><br>常见的 3–4 分钟歌曲，在较新的 iPhone 上大约 30–60 秒。</p>
+            <p><strong>VSep 如何收费？</strong><br>App Store 可免费下载，高级功能通过可选的应用内购买解锁。</p>
+
+            <div class="guide-cta">
+                <h3>用 VSep 制作伴奏版</h3>
+                <p>在 iPhone 上去掉人声并导出伴奏。不上传、无广告、无需登录。</p>
+                <div class="guide-cta-actions">
+                    <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">前往 App Store 下载</a>
+                    <a href="/vsep-cn.html" class="btn btn-secondary">了解 VSep 详情</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artligent. <a href="/index-cn.html">首页</a> · <a href="/vsep-cn.html">VSep</a> · <a href="/support-cn.html">支持</a> · <a href="/privacy-cn.html">隐私政策</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/main.js?v=20261229"></script>
+</body>
+</html>

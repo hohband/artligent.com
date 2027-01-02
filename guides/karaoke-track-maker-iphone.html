@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Make a Karaoke Track on iPhone (Offline) | Artligent</title>
+    <meta name="description" content="Make a karaoke backing track on iPhone without uploading the song. Import a local file, separate vocals on-device, and export a 44.1 kHz WAV instrumental.">
+    <link rel="canonical" href="https://artligent.com/guides/karaoke-track-maker-iphone.html">
+    <link rel="alternate" hreflang="en" href="https://artligent.com/guides/karaoke-track-maker-iphone.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/karaoke-track-maker-iphone-cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://artligent.com/guides/karaoke-track-maker-iphone.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/og/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artligent">
+    <meta property="og:title" content="How to Make a Karaoke Track on iPhone (Offline)">
+    <meta property="og:description" content="Make a karaoke backing track on iPhone without uploading the song. Separate vocals on-device and export an instrumental WAV.">
+    <meta property="og:url" content="https://artligent.com/guides/karaoke-track-maker-iphone.html">
+    <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Make a Karaoke Track on iPhone (Offline)">
+    <meta name="twitter:description" content="Make a karaoke backing track on iPhone without uploading the song.">
+    <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
+    <link rel="stylesheet" href="/css/style.css?v=20270101">
+    <style>
+        .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
+        .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
+        .guide-article h1 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.18; margin-bottom: 18px; }
+        .guide-lead { font-size: 1.125rem; color: var(--text-light); margin-bottom: 32px; }
+        .guide-article h2 { font-size: 1.5rem; margin: 40px 0 14px; }
+        .guide-article h3 { font-size: 1.15rem; margin: 28px 0 10px; }
+        .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
+        .guide-article ul, .guide-article ol { padding-left: 22px; margin-bottom: 18px; }
+        .guide-article a { text-decoration: underline; }
+        .guide-table-wrap { overflow-x: auto; margin: 20px 0 28px; }
+        .guide-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        .guide-table th, .guide-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; vertical-align: top; }
+        .guide-table th { background: var(--bg-light); color: var(--text); font-weight: 600; }
+        .guide-note { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0 28px; }
+        .guide-note p:last-child { margin-bottom: 0; }
+        .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
+        .guide-cta h3 { margin-bottom: 8px; }
+        .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+        .guide-updated { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Make a Karaoke Track on iPhone (Offline)",
+      "description": "Make a karaoke backing track on iPhone without uploading the song. Import a local file, separate vocals on-device, and export an instrumental WAV.",
+      "inLanguage": "en",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
+      "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://artligent.com/guides/karaoke-track-maker-iphone.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I make a karaoke track on iPhone without uploading the song?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. VSep separates a local song on the iPhone and exports an instrumental WAV. Audio stays on the device, and processing works in Airplane Mode after the app is installed." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to make a karaoke track with VSep?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone. Longer songs and older devices take more time." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can I still hear a faint vocal in the karaoke track?",
+          "acceptedAnswer": { "@type": "Answer", "text": "That leftover is called bleed. It is common on dense pop mixes, heavy reverb, and stacked harmonies. For home practice it is often acceptable." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can VSep process Apple Music or DRM iTunes songs?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Streaming-only tracks and older DRM-protected iTunes purchases cannot be processed. Import a local MP3, AAC, or WAV file through Files instead." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://artligent.com/" },
+        { "@type": "ListItem", "position": 2, "name": "VSep", "item": "https://artligent.com/vsep.html" },
+        { "@type": "ListItem", "position": 3, "name": "Karaoke Track Maker Guide", "item": "https://artligent.com/guides/karaoke-track-maker-iphone.html" }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="/js/analytics.js?v=20261230c"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="/" class="logo"><div class="logo-icon">A</div><span>Artligent</span></a>
+            <ul class="nav-links">
+                <li><a href="/vsep.html">VSep</a></li>
+                <li><a href="/support.html">Support</a></li>
+                <li><a href="/guides/karaoke-track-maker-iphone-cn.html">中文</a></li>
+                <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">Download VSep</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <article class="guide-article">
+            <span class="guide-kicker">GUIDE · KARAOKE</span>
+            <h1>How to Make a Karaoke Track on iPhone (Offline)</h1>
+            <p class="guide-updated">Updated January 2, 2027</p>
+            <p class="guide-lead"><strong>Short answer:</strong> To make a karaoke track on iPhone, import a local song, separate it into vocals and instrumental, then export the instrumental. <a href="/vsep.html">VSep</a> does this on the device. A typical 3–4 minute song takes about 30–60 seconds, and the file is not uploaded.</p>
+
+            <p>Karaoke sites and YouTube backing tracks only cover popular songs. If the track you want is a regional hit, a rehearsal recording, or a song that never got an official instrumental, you need to make the backing track yourself. On iPhone, that means starting from a file you already have and removing the lead vocal.</p>
+            <p>This guide covers the karaoke workflow specifically: which files work, how to export a usable backing track, what leftover vocal sounds like, and when a two-stem split is enough.</p>
+
+            <h2>What a karaoke track actually is</h2>
+            <p>A karaoke track is the song with the lead vocal reduced or removed, so you can sing over the remaining music. It is the same instrumental file a producer might call a backing track. VSep also exports the isolated vocal, but for karaoke you mainly need the instrumental WAV.</p>
+            <p>VSep is a two-stem splitter. It does not create a lyrics video, a key change, or separate drum and bass files. If you only need to practice singing, two stems are enough.</p>
+
+            <h2>Karaoke sites vs. making the track on your phone</h2>
+            <div class="guide-table-wrap">
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Need</th>
+                            <th>Karaoke catalog or cloud site</th>
+                            <th>VSep on iPhone</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Song coverage</td>
+                            <td>Only tracks someone already prepared</td>
+                            <td>Any local MP3, AAC, or WAV you can import</td>
+                        </tr>
+                        <tr>
+                            <td>Upload</td>
+                            <td>Cloud removers ask you to upload the song</td>
+                            <td>No upload. Processing stays on the phone</td>
+                        </tr>
+                        <tr>
+                            <td>Offline use</td>
+                            <td>Usually needs a network</td>
+                            <td>Works in Airplane Mode after install</td>
+                        </tr>
+                        <tr>
+                            <td>Private recordings</td>
+                            <td>A poor fit for demos and voice memos</td>
+                            <td>The file never leaves the device</td>
+                        </tr>
+                        <tr>
+                            <td>Output</td>
+                            <td>Often a streamed video or locked file</td>
+                            <td>Stereo WAV at 44.1 kHz you can keep</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>How to make a karaoke track on iPhone</h2>
+            <ol>
+                <li><strong>Get a local file.</strong> Use a song stored on the phone: Music Library if the file is actually downloaded, Files, or a share from another app. Streaming-only tracks cannot be separated.</li>
+                <li><strong>Import it into VSep.</strong> Grant Music Library access if iOS asks. If a library song fails, export or download a local copy and import it through Files.</li>
+                <li><strong>Run separation.</strong> VSep builds a vocals track and an instrumental track on the device. Leave some free storage; about 2 GB is a safe margin for longer files.</li>
+                <li><strong>Export the instrumental.</strong> Save the instrumental as a stereo WAV at 44.1 kHz. That is the karaoke backing track. You can also share it to Files, GarageBand, or a karaoke player.</li>
+                <li><strong>Listen once before you sing.</strong> Check the chorus and any quiet intro. If a faint vocal remains, that is bleed, not a failed export.</li>
+            </ol>
+            <div class="guide-note">
+                <p><strong>Practice tip:</strong> keep the original song. If the first instrumental is too messy, rerun a cleaner source later. Export creates new files; it does not overwrite the original.</p>
+            </div>
+
+            <h2>Files, devices, and songs that will not work</h2>
+            <h3>Supported audio</h3>
+            <p>VSep supports MP3, AAC, and WAV. Export is stereo WAV at 44.1 kHz, which plays in most karaoke and music apps.</p>
+            <h3>Songs that cannot be processed</h3>
+            <p>Older iTunes purchases protected by DRM cannot be processed. Apple Music or other streaming tracks that are not stored as a local file also cannot be separated. Download or obtain a local copy first, and only process audio you own or have permission to use.</p>
+            <h3>Devices</h3>
+            <p>VSep requires iOS 16.0 or later and runs on iPhone and iPad. For smoother processing, use a device with an A12 chip or newer. A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone.</p>
+
+            <h2>How to get a more usable karaoke backing track</h2>
+            <ul>
+                <li><strong>Start with a clear lead vocal.</strong> Dry, upfront singing separates more cleanly than whispered, heavily reverbed, or vocoded vocals.</li>
+                <li><strong>Prefer a decent source file.</strong> A clean WAV or high-quality AAC usually works better than a heavily compressed download.</li>
+                <li><strong>Expect some bleed on dense mixes.</strong> Pop choruses with stacked harmonies often leave a faint voice. For home karaoke that is usually fine.</li>
+                <li><strong>Use headphones while checking the result.</strong> Phone speakers hide leftover vocal and make a weak split sound cleaner than it is.</li>
+            </ul>
+
+            <h2>Home karaoke, covers, and copyright</h2>
+            <p>Making a backing track for private practice is different from posting a cover, selling the instrumental, or uploading the separated file. Separation does not give you new rights to a commercial song. If you are unsure, keep the karaoke track private.</p>
+            <p>VSep does not upload audio or require an account. That matters when the song is a rehearsal take or a demo you do not want on a cloud server. See the <a href="/privacy.html">privacy policy</a> for the app, and the <a href="/support.html">help center</a> for import errors.</p>
+
+            <h2>Related guides</h2>
+            <ul>
+                <li><a href="/guides/offline-vocal-remover-iphone.html">Offline vocal remover for iPhone</a> — the broader comparison of on-device and cloud tools.</li>
+                <li><a href="/guides/make-instrumental-iphone.html">How to make an instrumental version on iPhone</a> — the same backing track, aimed at practice and arranging.</li>
+                <li><a href="/guides/extract-acapella-iphone.html">How to extract an acapella on iPhone</a> — if you need the vocal instead of the backing track.</li>
+            </ul>
+
+            <h2>FAQ</h2>
+            <p><strong>Can I make a karaoke track on iPhone without uploading the song?</strong><br>Yes. Import a local file into VSep, run separation, and export the instrumental WAV. The audio stays on the device.</p>
+            <p><strong>How long does it take?</strong><br>A typical 3–4 minute song takes about 30–60 seconds on a modern iPhone. Longer songs and older devices take more time.</p>
+            <p><strong>Why can I still hear a faint vocal?</strong><br>Leftover vocal is called bleed. It is common on dense mixes, heavy reverb, and stacked harmonies.</p>
+            <p><strong>Can I use Apple Music songs?</strong><br>Only if the song is stored as a local file that is not DRM-protected. Streaming-only tracks and older protected iTunes purchases cannot be processed.</p>
+            <p><strong>Does VSep change the key or add lyrics?</strong><br>No. It exports vocals and instrumental audio only.</p>
+            <p><strong>Is VSep free to try?</strong><br>VSep is a free download on the App Store, with an optional in-app purchase for premium features.</p>
+
+            <div class="guide-cta">
+                <h3>Make a karaoke track with VSep</h3>
+                <p>Separate the song on your iPhone and export the instrumental. No uploads, no ads, no account.</p>
+                <div class="guide-cta-actions">
+                    <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">Download on App Store</a>
+                    <a href="/vsep.html" class="btn btn-secondary">Explore VSep</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artligent. <a href="/">Home</a> · <a href="/vsep.html">VSep</a> · <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/main.js?v=20261229"></script>
+</body>
+</html>

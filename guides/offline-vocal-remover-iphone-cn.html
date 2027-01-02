@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>iPhone 离线 AI 人声分离工具对比（不上传云端）| Artligent</title>
-    <meta name="description" content="对比云端人声分离网页/App 与 iPhone 本地 CoreML 离线处理：了解为什么本地人声分离更能保护隐私、飞行模式可用、无需排队上传。">
+    <title>iPhone 离线 AI 人声分离指南（不上传云端）| Artligent</title>
+    <meta name="description" content="如何在 iPhone 上不上传音频、离线把歌曲拆成人声和伴奏。对比云端工具与本地 CoreML，说明格式限制、操作步骤和适用场景。">
     <link rel="canonical" href="https://artligent.com/guides/offline-vocal-remover-iphone-cn.html">
     <link rel="alternate" hreflang="en" href="https://artligent.com/guides/offline-vocal-remover-iphone.html">
     <link rel="alternate" hreflang="zh-Hans" href="https://artligent.com/guides/offline-vocal-remover-iphone-cn.html">
@@ -14,8 +14,8 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/og/apple-touch-icon.png">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Artligent">
-    <meta property="og:title" content="iPhone 离线 AI 人声分离工具对比（不上传云端）">
-    <meta property="og:description" content="云端提取伴奏 vs. iPhone 本地 CoreML：用 VSep 私密、快速地分离纯人声与伴奏。">
+    <meta property="og:title" content="iPhone 离线 AI 人声分离指南（不上传云端）">
+    <meta property="og:description" content="在 iPhone 上不上传音频，离线提取伴奏与纯人声。用 VSep 完成本地分离。">
     <meta property="og:url" content="https://artligent.com/guides/offline-vocal-remover-iphone-cn.html">
     <meta property="og:image" content="https://artligent.com/assets/og/vsep.png">
     <meta property="og:image:width" content="1200">
@@ -23,24 +23,30 @@
     <meta property="og:locale" content="zh_CN">
     <meta property="og:locale:alternate" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="iPhone 离线 AI 人声分离工具对比（不上传云端）">
-    <meta name="twitter:description" content="对比云端人声分离工具与 iPhone 本地 CoreML 离线处理，断网也能提取伴奏与纯人声。">
+    <meta name="twitter:title" content="iPhone 离线 AI 人声分离指南（不上传云端）">
+    <meta name="twitter:description" content="在 iPhone 上不上传音频，离线提取伴奏与纯人声。">
     <meta name="twitter:image" content="https://artligent.com/assets/og/vsep.png">
-    <link rel="stylesheet" href="/css/style.css?v=20261229">
+    <link rel="stylesheet" href="/css/style.css?v=20270101">
     <style>
         .guide-article { max-width: 780px; margin: 0 auto; padding: 120px 24px 80px; }
         .guide-kicker { color: var(--primary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; display: inline-block; }
         .guide-article h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.25; margin-bottom: 18px; }
         .guide-lead { font-size: 1.08rem; color: var(--text-light); margin-bottom: 32px; }
         .guide-article h2 { font-size: 1.4rem; margin: 38px 0 14px; }
+        .guide-article h3 { font-size: 1.12rem; margin: 26px 0 10px; }
         .guide-article p, .guide-article li { color: var(--text-light); margin-bottom: 14px; }
-        .guide-article ul { padding-left: 22px; margin-bottom: 18px; }
-        .guide-table { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 0.95rem; }
-        .guide-table th, .guide-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; }
+        .guide-article ul, .guide-article ol { padding-left: 22px; margin-bottom: 18px; }
+        .guide-article a { text-decoration: underline; }
+        .guide-table-wrap { overflow-x: auto; margin: 20px 0 28px; }
+        .guide-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        .guide-table th, .guide-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; vertical-align: top; }
         .guide-table th { background: var(--bg-light); color: var(--text); font-weight: 600; }
+        .guide-note { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0 28px; }
+        .guide-note p:last-child { margin-bottom: 0; }
         .guide-cta { background: var(--bg-light); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-top: 40px; }
         .guide-cta h3 { margin-bottom: 8px; }
         .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+        .guide-updated { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
     </style>
     <script type="application/ld+json">
 {
@@ -48,11 +54,11 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "iPhone 离线 AI 人声分离工具对比（不上传云端）",
-      "description": "对比云端人声分离网页/App 与 iPhone 本地 CoreML 离线处理。",
+      "headline": "iPhone 离线 AI 人声分离指南（不上传云端）",
+      "description": "如何在 iPhone 上不上传音频、离线把歌曲拆成人声和伴奏。",
       "inLanguage": "zh-Hans",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2027-01-01",
       "author": { "@type": "Organization", "name": "Artligent", "url": "https://artligent.com/" },
       "publisher": { "@type": "Organization", "name": "Artligent", "logo": { "@type": "ImageObject", "url": "https://artligent.com/assets/og/apple-touch-icon.png" } },
       "mainEntityOfPage": "https://artligent.com/guides/offline-vocal-remover-iphone-cn.html"
@@ -63,12 +69,32 @@
         {
           "@type": "Question",
           "name": "iPhone 能不能完全离线分离人声和伴奏？",
-          "acceptedAnswer": { "@type": "Answer", "text": "可以。VSep 基于 Apple CoreML 在 iPhone 本地运行 AI 模型，无需联网、不上传音频到服务器即可完成人声与伴奏分离。" }
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。VSep 把 CoreML 模型放在 iPhone 本地，无需联网即可把歌曲拆成纯人声和伴奏两轨，音频不会离开设备。" }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样在 iPhone 上去人声且不上传歌曲？",
+          "acceptedAnswer": { "@type": "Answer", "text": "把 MP3、AAC 或 WAV 从音乐库、文件 App 或分享菜单导入 VSep，完成本地分离后，导出 44.1 kHz 立体声 WAV 伴奏轨即可。" }
+        },
+        {
+          "@type": "Question",
+          "name": "VSep 能拆出鼓、贝斯等更多分轨吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不能。VSep 是两轨分离工具，只输出纯人声和伴奏。如果需要鼓、贝斯、吉他或钢琴单独成轨，请使用多轨分离工具。" }
         },
         {
           "@type": "Question",
           "name": "为什么推荐本地人声分离而不是云端网页？",
-          "acceptedAnswer": { "@type": "Answer", "text": "本地处理可保护未发布的原创 Demo 和个人录音不离开手机，飞行模式可用，无需排队上传，也没有弹窗广告。" }
+          "acceptedAnswer": { "@type": "Answer", "text": "本地处理可让未发布 Demo 和个人录音留在手机里，飞行模式可用，无需排队上传，也不需要注册账号。" }
+        },
+        {
+          "@type": "Question",
+          "name": "VSep 支持哪些音频文件？",
+          "acceptedAnswer": { "@type": "Answer", "text": "支持 MP3、AAC、WAV 等常见格式。受 DRM 保护的旧 iTunes 购买歌曲无法处理。若音乐库歌曲导入失败，请改用文件 App 导入本地文件。" }
+        },
+        {
+          "@type": "Question",
+          "name": "VSep 如何收费？",
+          "acceptedAnswer": { "@type": "Answer", "text": "App Store 可免费下载，高级功能通过可选的应用内购买解锁。" }
         }
       ]
     },
@@ -95,67 +121,148 @@
                 <li><a href="/guides/offline-vocal-remover-iphone.html">English</a></li>
                 <li><a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">下载 VSep</a></li>
             </ul>
+            <button class="mobile-menu-btn" aria-label="打开菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </nav>
     </header>
 
     <main>
         <article class="guide-article">
             <span class="guide-kicker">指南 · 音频与隐私</span>
-            <h1>iPhone 离线 AI 人声分离工具对比（不上传云端）</h1>
-            <p class="guide-lead"><strong>结论先行：</strong>如果你希望在 iPhone 上把歌曲拆成纯人声与伴奏，同时<strong>不把音频上传到任何第三方服务器</strong>，<strong>VSep</strong> 通过 Apple CoreML 实现 100% 本地推理，飞行模式下同样可用。</p>
+            <h1>iPhone 离线 AI 人声分离指南（不上传云端）</h1>
+            <p class="guide-updated">更新于 2027 年 1 月 1 日</p>
+            <p class="guide-lead"><strong>结论先行：</strong>如果要在 iPhone 上去掉歌曲人声、同时<strong>不把文件上传到服务器</strong>，请用本地处理的 App。<a href="/vsep-cn.html">VSep</a> 通过 Apple CoreML 在手机上完成分离，飞行模式可用，并导出两轨：纯人声、纯伴奏。</p>
+
+            <p>搜索人声分离的人，通常只要两种结果。唱歌的人要卡拉 OK 伴奏；做翻唱、混音的人要干净的清唱轨。云端网页也能做，但需要上传歌曲、排队等待，还常常要注册账号。未发布的 Demo、排练录音，都不适合放到别人的服务器上。</p>
+            <p>这篇指南说明离线分离能做什么、不能做什么、在 iPhone 上怎么操作、哪些文件能用，以及什么情况下两轨工具就够用。</p>
+
+            <h2>离线人声分离实际在做什么</h2>
+            <p>现在的人声分离不是简单把左右声道相减。模型会估计混音里哪些部分属于人声、哪些属于其余伴奏，然后生成两个新文件：</p>
+            <ul>
+                <li><strong>伴奏 / 卡拉 OK 轨：</strong>尽量去掉主唱后的版本。</li>
+                <li><strong>纯人声 / 清唱轨：</strong>单独留下的歌声，适合混音、扒谱或练歌。</li>
+            </ul>
+            <p>VSep 是两轨分离工具，不会把鼓、贝斯、吉他或钢琴单独导出。如果你的项目需要这些分轨，请用四轨或六轨工具。如果只需要伴奏或清唱，两轨就够，流程也更简单。</p>
 
             <h2>本地 CoreML 与云端人声分离工具对比</h2>
-            <table class="guide-table">
-                <thead>
-                    <tr>
-                        <th>对比维度</th>
-                        <th>VSep（iPhone 本地）</th>
-                        <th>常见云端网页 / App</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>音频处理位置</td>
-                        <td>100% 本地 CoreML</td>
-                        <td>上传至远端服务器</td>
-                    </tr>
-                    <tr>
-                        <td>断网 / 飞行模式</td>
-                        <td>支持</td>
-                        <td>不支持</td>
-                    </tr>
-                    <tr>
-                        <td>是否需要注册账号</td>
-                        <td>不需要</td>
-                        <td>通常需要登录</td>
-                    </tr>
-                    <tr>
-                        <td>上传等待与排队</td>
-                        <td>无上传，立即开始</td>
-                        <td>受网速与服务器队列影响</td>
-                    </tr>
-                    <tr>
-                        <td>广告与追踪</td>
-                        <td>无</td>
-                        <td>免费版常见广告或限额</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="guide-table-wrap">
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>对比维度</th>
+                            <th>VSep（iPhone 本地）</th>
+                            <th>常见云端网页 / App</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>音频处理位置</td>
+                            <td>本地 CoreML</td>
+                            <td>上传至远端服务器</td>
+                        </tr>
+                        <tr>
+                            <td>断网 / 飞行模式</td>
+                            <td>安装完成后可用</td>
+                            <td>不可用</td>
+                        </tr>
+                        <tr>
+                            <td>是否需要注册账号</td>
+                            <td>不需要</td>
+                            <td>通常需要</td>
+                        </tr>
+                        <tr>
+                            <td>上传等待与排队</td>
+                            <td>无上传，在手机上直接开始</td>
+                            <td>受网速、文件大小和服务器队列影响</td>
+                        </tr>
+                        <tr>
+                            <td>广告与追踪</td>
+                            <td>App 内无广告、无追踪</td>
+                            <td>免费版常见</td>
+                        </tr>
+                        <tr>
+                            <td>输出结果</td>
+                            <td>纯人声 WAV + 伴奏 WAV</td>
+                            <td>因工具而异，部分支持更多分轨</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>如果你需要很多分轨、在电脑上批量处理，或模型大到手机跑不动，云端工具仍然有用。如果只是在 iPhone 上处理一首歌，尤其是私人录音，本地流程更短：导入、分离、导出。</p>
+
+            <h2>如何在 iPhone 上去掉歌曲人声</h2>
+            <p>VSep 的流程是三步。一首常见的 3–4 分钟歌曲，在较新的 iPhone 上大约需要 30–60 秒。处理可在后台继续，期间可以切换到其他 App。</p>
+            <ol>
+                <li><strong>导入歌曲。</strong>从音乐库选曲，或从文件 App 选取，也可以通过分享菜单把音频送进 VSep。如果系统询问，请允许访问音乐库。</li>
+                <li><strong>开始分离。</strong>VSep 在设备上分析混音并生成两轨。请预留足够存储空间，较长文件建议至少留出约 2 GB。</li>
+                <li><strong>导出。</strong>把纯人声、伴奏或两者都保存为 44.1 kHz 立体声 WAV，也可以分享到其他 App。</li>
+            </ol>
+            <div class="guide-note">
+                <p><strong>飞行模式检查：</strong>安装 VSep 后打开飞行模式，再分离同一首歌。如果仍能完成，说明模型在手机本地运行。云端人声分离工具在这一步会失败。</p>
+            </div>
+
+            <h2>支持的格式、设备和限制</h2>
+            <h3>音频格式</h3>
+            <p>VSep 支持 MP3、AAC、WAV 等常见格式。导出为 44.1 kHz 立体声 WAV，方便放进库乐队、数字音频工作站或卡拉 OK 播放器。</p>
+            <h3>无法导入的歌曲</h3>
+            <p>受 DRM 保护的旧 iTunes 购买歌曲无法处理。只存在于流媒体、没有本地文件的曲目也不能分离。如果音乐库歌曲导入失败，请先得到本地副本，再通过文件 App 导入。</p>
+            <h3>设备要求</h3>
+            <p>VSep 需要 iOS 16.0 或更高版本，支持 iPhone 和 iPad。为了更顺畅，建议使用 A12 及更新芯片，也就是 iPhone XS 及之后的机型。长歌曲如果卡住，可先关掉其他占用较高的 App，再拿较短的文件试一次。</p>
+            <h3>两轨分离做不到的事</h3>
+            <ul>
+                <li>不能单独导出鼓、贝斯或吉他。</li>
+                <li>不能给你原本没有的版权。把商业歌曲分离开，并不等于可以公开发布。</li>
+                <li>不能保证每一首都分得很干净。混响很重、和声叠得很厚、人声和乐器频率接近的歌，分离会更难。</li>
+            </ul>
+
+            <h2>怎样得到更干净的伴奏或清唱</h2>
+            <p>分离效果更多取决于源文件，而不是多点一次按钮。下面这些检查有帮助：</p>
+            <ul>
+                <li><strong>尽量用本地、码率较高的文件。</strong>干净的 WAV 或高质量 AAC，通常比压缩很重的下载更好分。</li>
+                <li><strong>优先选择主唱清楚的歌。</strong>干声、靠前的人声，通常比气声、重混响或电音人声更好分离。</li>
+                <li><strong>两轨都听一遍。</strong>伴奏里如果还留着一点人声，这叫残留。流行混音里很常见。自己练歌通常可以接受；若要公开发布混音，可能需要别的工具或官方分轨。</li>
+                <li><strong>保留原始文件。</strong>导出的是新的 WAV，之后还可以换更好的源文件再跑一次。</li>
+            </ul>
 
             <h2>哪些场景最适合离线人声分离</h2>
             <ul>
-                <li><strong>唱歌 / 翻唱练歌</strong>：快速提取冷门歌曲的伴奏或消音轨。</li>
-                <li><strong>原创音乐人与词曲作者</strong>：未发布的 Demo 和灵感录音不离开自己的手机。</li>
-                <li><strong>混音 / 剪辑创作者</strong>：在没有 Wi-Fi 的外出场景也能随时提取清唱素材。</li>
+                <li><strong>唱歌 / 翻唱练歌：</strong>用手机里已有的歌做伴奏，包括卡拉 OK 网站没有收录的冷门曲。</li>
+                <li><strong>靠耳朵扒歌的乐手：</strong>去掉人声后循环伴奏，方便听清要练的声部。</li>
+                <li><strong>词曲作者与制作人：</strong>未发布 Demo 和灵感录音留在设备上，处理过程不上传。</li>
+                <li><strong>混音与剪辑：</strong>在飞机上、排练室或没有稳定 Wi-Fi 的地方，也能提取清唱或伴奏。</li>
+            </ul>
+
+            <h2>隐私、版权与使用边界</h2>
+            <p>VSep 不上传音频、不创建账号，App 内也不收集使用数据。客户 Demo、学生录音或刚写完的歌，都更适合留在自己手机里。更多说明见 <a href="/privacy-cn.html">隐私政策</a>。Artligent 网站本身使用可选的访问统计；iOS App 不使用。</p>
+            <p>分离之后，版权规则仍然有效。请只处理你拥有或已获授权的音频。在家练歌，和把分离后的商业歌曲发到网上或拿去出售，不是同一件事。如果不确定，请把导出结果留作私人使用。</p>
+
+            <h2>什么时候适合用 VSep</h2>
+            <p>如果你要的是 iPhone 上的私密、离线人声分离，只需要人声和伴奏两轨，并且希望在本地一次做完，而不是去云端排队，VSep 合适。如果你需要四轨以上、电脑批量处理，或不想安装 App、只想在临时电脑上用网页工具，请另选方案。</p>
+            <p>产品介绍和 App Store 链接见 <a href="/vsep-cn.html">VSep 页面</a>。导入失败和设备问题见 <a href="/support-cn.html">帮助中心</a>。</p>
+
+            <h2>相关指南</h2>
+            <ul>
+                <li><a href="/guides/karaoke-track-maker-iphone-cn.html">如何在 iPhone 上制作卡拉 OK 伴奏</a></li>
+                <li><a href="/guides/extract-acapella-iphone-cn.html">如何在 iPhone 上提取纯人声</a></li>
+                <li><a href="/guides/make-instrumental-iphone-cn.html">如何在 iPhone 上制作伴奏版</a></li>
             </ul>
 
             <h2>常见问题</h2>
-            <p><strong>iPhone 能不能完全离线分离人声和伴奏？</strong><br>可以。VSep 内置 CoreML 模型，全程在手机本地运行，音频不会离开设备。</p>
-            <p><strong>VSep 如何收费？</strong><br>App Store 可免费下载体验，含可选的应用内购买解锁高级功能。</p>
+            <p><strong>iPhone 能不能完全离线分离人声和伴奏？</strong><br>可以。VSep 内置 CoreML 模型，无需联网，音频也不会离开手机。</p>
+            <p><strong>怎样在 iPhone 上去人声且不上传歌曲？</strong><br>导入 MP3、AAC 或 WAV，在 VSep 里完成本地分离，再导出伴奏 WAV。整个过程文件都留在设备上。</p>
+            <p><strong>飞行模式下能用吗？</strong><br>可以。App 安装完成后，分离不需要网络。</p>
+            <p><strong>VSep 能拆出鼓、贝斯等更多分轨吗？</strong><br>不能。VSep 只输出纯人声和伴奏两轨。</p>
+            <p><strong>处理一首歌要多久？</strong><br>常见的 3–4 分钟歌曲，在较新的 iPhone 上大约 30–60 秒。更长的歌或较旧的设备会更久。</p>
+            <p><strong>为什么有的歌分不干净？</strong><br>重混响、密集和声、人声和乐器频率接近的混音更难分离。效果因录音而异。</p>
+            <p><strong>VSep 如何收费？</strong><br>App Store 可免费下载，高级功能通过可选的应用内购买解锁。</p>
+            <p><strong>分离后的音轨可以商用吗？</strong><br>只有在你本来就拥有原音频权利时才可以。分离本身不会带来新的授权。</p>
 
             <div class="guide-cta">
                 <h3>在 iPhone 上体验 VSep</h3>
-                <p>隐私安全的本地 AI 人声分离 — 不上传、无广告、无需登录。</p>
+                <p>在设备本地分离人声与伴奏。不上传、无广告、无需登录。</p>
                 <div class="guide-cta-actions">
                     <a href="https://apps.apple.com/us/app/vsep/id6759715582" class="btn btn-primary">前往 App Store 下载</a>
                     <a href="/vsep-cn.html" class="btn btn-secondary">了解 VSep 详情</a>
@@ -167,9 +274,10 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-bottom">
-                <p>&copy; 2026 Artligent. <a href="/index-cn.html">首页</a> · <a href="/vsep-cn.html">VSep</a> · <a href="/privacy-cn.html">隐私政策</a></p>
+                <p>&copy; 2026 Artligent. <a href="/index-cn.html">首页</a> · <a href="/vsep-cn.html">VSep</a> · <a href="/support-cn.html">支持</a> · <a href="/privacy-cn.html">隐私政策</a></p>
             </div>
         </div>
     </footer>
+    <script src="/js/main.js?v=20261229"></script>
 </body>
 </html>
